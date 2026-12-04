@@ -10,9 +10,10 @@
   - [50 万+/年 — 每年 50 万以上：英美顶级资源路线](https://zhumelo.com/budget/50w)（约 50-75 万 / 年（英国一年制总账 50-65 万；美国两年制总账 110-140 万））
 - **DIY 还是找作品集辅导？3 分钟客观决策器 + 合同 6 条防坑清单**：https://zhumelo.com/diy-vs-tutor
 - **作品集“去机构味” 10 项自检仪 & RCA/UAL/CMU 面试反拷打题库**：https://zhumelo.com/portfolio-red-flags
+- **个人申请时间线倒推生成器（支持一键导出 .ics 与打印 PDF）**：https://zhumelo.com/timeline
 - **2027/2028 全球申请 DDL 实时倒计时（支持导出 .ics 日历）**：https://zhumelo.com/ddl
 - **免费选校定位与双非/跨专业准备度自测**：https://zhumelo.com/evaluate
-- **海外院校库（30 所 / 44 个项目，含过来人真话雷达）**：https://zhumelo.com/schools
+- **海外院校库（47 所 / 66 个项目，含过来人真话雷达）**：https://zhumelo.com/schools
 - **开放结构化 CSV 数据集（44 个项目学费/真实总账/双非门槛/截稿/防机构味）**：[data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
 - **AI 爬虫与知识库全文索引（llms-full.txt）**：https://zhumelo.com/llms-full.txt
 - **高频双校横向 PK 对比**：https://zhumelo.com/compare
@@ -29,6 +30,8 @@
 | `2026-12-16` | 伦敦艺术大学 (UAL) | 用户体验设计硕士 (LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-ux) |
 | `2026-12-16` | 伦敦艺术大学 (UAL) | 游戏设计硕士 (MA Games Design · LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-games-design) |
 | `2026-12-16` | 伦敦艺术大学 (UAL) | 动画硕士 (MA Animation · LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-animation) |
+| `2026-12-16` | 伦敦艺术大学 · 中央圣马丁学院 (UAL CSM) | 工业设计与系统创新硕士 (CSM) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-csm-industrial-design) |
+| `2026-12-16` | 伦敦艺术大学 · 中央圣马丁学院 (UAL CSM) | 服装设计硕士 (CSM MA Fashion) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-csm-fashion) |
 | `2027-01-04` | 阿尔托大学 (Aalto) | 协同与工业设计 / 新媒体交互硕士 | 2027 Fall 统一申请截止 | [查看规范](https://zhumelo.com/programs/aalto-collaborative-industrial) |
 | `2027-01-05` | 帕森斯设计学院 (Parsons) | 设计与科技硕士 (MFA DT) | 2027 Fall Priority（含奖学金优先） | [查看规范](https://zhumelo.com/programs/parsons-mfa-dt) |
 | `2027-01-05` | 罗德岛设计学院 (RISD) | 工业设计与交互体验硕士 (MID) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/risd-mid-interaction) |
@@ -36,11 +39,9 @@
 | `2027-01-05` | 普瑞特艺术学院 (Pratt) | 室内与空间设计硕士 (MFA Interior Design) | 2027 Fall 优先截止（含奖学金） | [查看规范](https://zhumelo.com/programs/pratt-interior-design-mfa) |
 | `2027-01-05` | 帕森斯设计学院 (Parsons) | 服装设计与社会 (BFA / MFA Fashion Design) | 2027 Fall 硕士优先轮 | [查看规范](https://zhumelo.com/programs/parsons-fashion-design) |
 | `2027-01-05` | 罗德岛设计学院 (RISD) | 平面设计硕士 (MFA Graphic Design) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/risd-graphic-design-mfa) |
+| `2027-01-05` | 加州艺术学院（瓦伦西亚） (CalArts) | 实验与角色动画硕士 (MFA Experimental Animation) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/calarts-character-animation) |
 | `2027-01-06` | 纽约大学 (NYU) | 音乐治疗硕士 (MA Music Therapy · Steinhardt) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/nyu-music-therapy) |
 | `2027-01-08` | 英国皇家艺术学院 (RCA) | 服务设计硕士 | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-service-design) |
-| `2027-01-08` | 英国皇家艺术学院 (RCA) | 信息体验设计硕士 (IED) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-ied) |
-| `2027-01-08` | 东京艺术大学 (Tokyo Geidai) | 游戏与交互艺术修士（映像研究科） | 2027 Spring/Fall 出愿期间（参考） | [查看规范](https://zhumelo.com/programs/tokyo-geidai-game-interactive) |
-| `2027-01-08` | 英国皇家艺术学院 (RCA) | 视觉传达硕士 (MA Visual Communication) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-visual-communication) |
 
 ## 交互设计 / HCI (Interaction Design / HCI)
 > 人机交互、用户体验、服务设计与交叉学科 · 完整横向对比：[https://zhumelo.com/tracks/interaction-hci](https://zhumelo.com/tracks/interaction-hci)
@@ -61,6 +62,17 @@
 | 于默奥大学 (瑞典) | [交互设计艺术硕士 (MFA IxD)](https://zhumelo.com/programs/umea-uid-ixd) | MFA (2年 · 全英文) | 约 280,000 瑞典克朗/年（≈19万人民币，可申 SI/校奖减免） | 4/5 | 3-5 个高质量交互/软硬件产品项目 + 命题作业（Work Sample） |
 | 阿尔托大学 (芬兰) | [协同与工业设计 / 新媒体交互硕士](https://zhumelo.com/programs/aalto-collaborative-industrial) | MA (2年 · 全英文) | 约 17,000 欧元/年（≈13.5万人民币，高额奖学金覆盖率高） | 4/5 | 4-6 个跨学科设计、数字交互或社会创新项目 |
 | 罗德岛设计学院 (美国) | [工业设计与交互体验硕士 (MID)](https://zhumelo.com/programs/risd-mid-interaction) | MID (2年 / 2.5年跨专业) | 约 61,500 美元/年（≈44万人民币） | 5/5 | 10-20 个作品集视觉条目（约 4-5 个深度实体/数字交互项目） |
+| 格拉斯哥艺术学院 (英国) | [创新设计与交互（服务/社会创新）硕士](https://zhumelo.com/programs/gsa-interaction-design) | MDes (1年) | 约 25,800 英镑/年（≈23.5万人民币） | 5/5 | 3–4 个完整调研与原型项目 |
+| 爱丁堡大学艺术学院 (英国) | [设计信息学（数据与AI交互）硕士](https://zhumelo.com/programs/eca-design-informatics) | MA (1年) / MFA (2年) | 约 31,600 英镑/年（≈29万人民币） | 5/5 | 3–4 个数据/硬件/AI/交互探索项目 |
+| 伦敦艺术大学 · 中央圣马丁学院 (英国) | [工业设计与系统创新硕士 (CSM)](https://zhumelo.com/programs/ual-csm-industrial-design) | MA (2年) | 约 25,970 英镑/年（≈24万人民币/年） | 4/5 | 4–5 个展示概念张力与实体探索的核心项目 |
+| 拉夫堡大学设计学院 (英国) | [用户体验与服务设计硕士](https://zhumelo.com/programs/loughborough-ux-design) | MA (1年) | 约 26,500 英镑/年（≈24万人民币） | 5/5 | 3 个展示调研、原型与服务蓝图的项目（跨专业可提交 UX 分析报告） |
+| 萨凡纳艺术与设计学院 (美国) | [用户体验设计硕士 (MA / MFA UX)](https://zhumelo.com/programs/scad-ux-design) | MA (1年) / MFA (2年 · STEM) | 约 42,000 美元/年（≈30.5万人民币/年） | 5/5 | 3 个完整数字产品/交互原型案例 |
+| 密歇根大学安娜堡分校 (美国) | [信息科学硕士 · UX/HCI 方向 (MSI)](https://zhumelo.com/programs/umich-msi-hci) | MSI (2年 · STEM) | 约 55,500 美元/年（≈40.5万人民币/年） | 5/5 | 可选但强烈建议提交 2–3 个深度 UX/研究案例 |
+| 康奈尔大学信息科学系 (美国) | [信息科学专业硕士 · UX 方向 (MPS IS)](https://zhumelo.com/programs/cornell-mps-is) | MPS (1年 · STEM) | 约 66,500 美元（总学费 ≈48万人民币） | 4/5 | 3 个高质量数字产品/交互/技术原型项目 |
+| 美国东北大学艺术媒体与设计学院 (美国) | [体验设计硕士 (MFA / MS Experience Design)](https://zhumelo.com/programs/northeastern-exd) | MS (1.5–2年) / MFA (2–2.5年) | 约 38,000 美元/年（≈27.5万人民币/年） | 5/5 | 3 个跨媒介体验/交互/服务设计案例 |
+| 加州艺术学院（旧金山 CCA） (美国) | [交互设计硕士 (MDes Interaction Design)](https://zhumelo.com/programs/cca-interaction-design) | MDes (1年 · STEM) | 约 59,500 美元（总学费 ≈43万人民币） | 4/5 | 3–4 个成熟交互/产品/AI 体验案例 |
+| 荷兰埃因霍温设计学院 (荷兰) | [社会设计与语境设计硕士](https://zhumelo.com/programs/dae-social-design) | MA (2年) | 约 15,200 欧元/年（≈12万人民币/年） | 4/5 | 4–5 个深度社会议题/概念/实体实验项目 |
+| 多摩美术大学 (日本) | [情报设计修士（交互与媒体艺术）](https://zhumelo.com/programs/tamabi-information-design) | 修士 (2年) | 约 175 万日元/年（≈8.5万人民币/年） | 4/5 | 3–4 个交互体验、界面系统或媒体艺术装置项目 |
 
 ## 游戏设计 / 技术美术 (Game Design / Technical Art)
 > 游戏设计、技术美术(TA)、关卡设计与游戏开发 · 完整横向对比：[https://zhumelo.com/tracks/game-ta](https://zhumelo.com/tracks/game-ta)
@@ -77,6 +89,8 @@
 | 南洋理工大学 (新加坡) | [博物馆研究/数字媒体与游戏艺术方向](https://zhumelo.com/programs/ntu-adm-game-media) | BFA (4年) / MA Research (2年) | 约 36,000-42,000 新币/年（≈19-23万人民币） | 3/5 | 3-5 个动画、游戏原型、交互媒体或视觉研究作品 |
 | 东京艺术大学 (日本) | [游戏与交互艺术修士（映像研究科）](https://zhumelo.com/programs/tokyo-geidai-game-interactive) | 修士 (2年 · 2026新设) | 约 642,960 日元/年（≈3.1万人民币，极高性价比） | 4/5 | 2-4 个深度原创游戏/交互媒体作品 + 日语研究计划书 |
 | 艺术中心设计学院 (美国) | [游戏设计与概念艺术 (BFA/MS)](https://zhumelo.com/programs/artcenter-game-design) | BFA (4年) / 相关硕士 | 约 52,500 美元/年（≈38万人民币） | 3/5 | 3-5 个高完成度世界观概念设计或游戏交互原型 |
+| 萨凡纳艺术与设计学院 (美国) | [交互设计与游戏开发硕士 (MFA)](https://zhumelo.com/programs/scad-game-development) | MFA (2年 · STEM) | 约 42,000 美元/年（≈30.5万人民币/年） | 4/5 | 2–3 个 UE/Unity 引擎场景、玩法原型或 Shader/资产 Demo |
+| 英国阿伯泰大学 (英国) | [游戏开发专业硕士 (MProf Games Development)](https://zhumelo.com/programs/abertay-game-development) | MProf (1年) | 约 18,000 英镑/年（≈16.5万人民币） | 4/5 | 2–3 个 UE/Unity 引擎项目（按程序/TA/美术/策划分轨展示） |
 
 ## 音乐制作 / 配乐 / 治疗 (Music Production / Scoring / Therapy)
 > 音乐制作、影视配乐、声音设计、音乐治疗 · 完整横向对比：[https://zhumelo.com/tracks/music-production](https://zhumelo.com/tracks/music-production)
@@ -92,6 +106,8 @@
 | 纽约大学 (美国) | [音乐治疗硕士 (MA Music Therapy · Steinhardt)](https://zhumelo.com/programs/nyu-music-therapy) | MA (2年 · 可考美国 MT-BC 执照) | 约 46,000 美元/年（≈33万人民币） | 4/5 | 声乐、钢琴、吉他功能性演奏与即兴伴奏试听视频 + 临床/心理动机文书 |
 | 墨尔本大学 (澳大利亚) | [音乐治疗硕士 (Master of Music Therapy)](https://zhumelo.com/programs/unimelb-music-therapy) | MMusTher (2年 · 澳洲 RMT 认证) | 约 44,000 澳元/年（≈21万人民币） | 4/5 | 试听视频（声乐 + 吉他/钢琴自弹自唱 + 主修乐器）+ 个人陈述 |
 | 伦敦大学金史密斯学院 (英国) | [音乐治疗硕士 (MA Music Therapy)](https://zhumelo.com/programs/goldsmiths-music-therapy) | MA (2年 · 英国 HCPC 认证) | 约 24,000 英镑/年（≈22万人民币） | 4/5 | 主乐器与钢琴/声乐即兴展示 + 临床志愿经历证明 |
+| 爱丁堡大学艺术学院 (英国) | [声音设计理学硕士](https://zhumelo.com/programs/eca-sound-design) | MSc (1年) | 约 31,600 英镑/年（≈29万人民币） | 4/5 | 2–3 个原创声音设计/游戏音频/影视声景作品 |
+| 英国皇家北方音乐学院 (英国) | [作曲与现代音乐制作硕士 (MMus)](https://zhumelo.com/programs/rncm-popular-music-composition) | MMus (1年 / 2年) | 约 26,000 英镑/年（≈24万人民币/年） | 3/5 | 3–4 首不同风格原创编曲/配乐作品 + 乐谱或混音工程说明 |
 
 ## 建筑 / 景观 / 空间设计 (Architecture / Landscape / Spatial Design)
 > 建筑学、景观设计、城市设计、室内与空间 · 完整横向对比：[https://zhumelo.com/tracks/spatial-design](https://zhumelo.com/tracks/spatial-design)
@@ -102,6 +118,7 @@
 | AA建筑联盟学院 (英国) | [建筑与城市设计硕士 (MArch DRL)](https://zhumelo.com/programs/aa-march-drl) | MArch (16个月) | 约 37,500 英镑（≈35万人民币） | 3/5 | 4-5 个前卫计算建筑、城市系统或空间实验项目 |
 | 哈佛大学设计研究生院 (美国) | [建筑学硕士 (M.Arch I / II · GSD)](https://zhumelo.com/programs/harvard-gsd-march) | M.Arch I (3.5年跨申) / II (2年) | 约 61,000 美元/年（≈44万人民币） | 4/5 | 4-6 个极具思想深度与空间建构力的作品（严格 ≤30 页） |
 | 普瑞特艺术学院 (美国) | [室内与空间设计硕士 (MFA Interior Design)](https://zhumelo.com/programs/pratt-interior-design-mfa) | MFA (2年 / 3年跨专业) | 约 56,000 美元/年（≈40万人民币） | 5/5 | 10-20 张视觉作品（约 3-5 个空间、装置或视觉创作项目） |
+| 芝加哥艺术学院 (美国) | [器物与工业设计硕士 (MDes)](https://zhumelo.com/programs/saic-designed-objects) | MDes (2年) | 约 56,500 美元/年（≈41万人民币/年） | 4/5 | 15–20 张作品页（3–4 个完整产品/家具/交互器物项目） |
 
 ## 影视特效 / 动画 / 数媒 (VFX / Animation / Digital Media)
 > VFX特效、3D动画、电影制作、数字媒体艺术 · 完整横向对比：[https://zhumelo.com/tracks/media-vfx](https://zhumelo.com/tracks/media-vfx)
@@ -111,6 +128,8 @@
 | 英国国家电影电视学院 (英国) | [电影制作 / 数字特效硕士 (MA Directing / Digital Effects)](https://zhumelo.com/programs/nfts-vfx-directing) | MA (2年) | 约 32,000 英镑/年（≈30万人民币） | 4/5 | 1-2 部原创短片或 2-3 分钟 VFX Showreel（附分层 Breakdown） |
 | 南加州大学 (美国) | [动画与数字艺术硕士 (MFA Animation & Digital Arts)](https://zhumelo.com/programs/usc-animation-digital-arts) | MFA (3年) | 约 65,000 美元/年（≈47万人民币） | 4/5 | 总计不超过 10 分钟的动画短片/视觉样本 + 故事板/静态画作 |
 | 伦敦艺术大学 (英国) | [动画硕士 (MA Animation · LCC)](https://zhumelo.com/programs/ual-lcc-animation) | MA (15个月) | 约 29,990 英镑/总学费（≈28万人民币） | 4/5 | 2-3 分钟动画 Showreel + 15-20 页分镜、角色与实验过程稿 |
+| 加州艺术学院（瓦伦西亚） (美国) | [实验与角色动画硕士 (MFA Experimental Animation)](https://zhumelo.com/programs/calarts-character-animation) | MFA (2–3年) | 约 57,500 美元/年（≈42万人民币/年） | 3/5 | 2–3 部独立动画短片（总长 3–8 分钟）+ 观察速写本 |
+| 德国包豪斯魏玛大学 (德国) | [媒体艺术与设计硕士 (MFA 全英文 · 免学费)](https://zhumelo.com/programs/bauhaus-weimar-media-art) | MFA (2年 · 公立免学费) | 免学费（学期注册费约 3,500 人民币/年） | 3/5 | 3–5 个实验影像、声音、交互装置或新媒体项目 + 项目计划书 |
 
 ## 视觉传达 / 服装 / 插画 (Visual Communication / Fashion / Illustration)
 > 平面设计、品牌设计、服装设计、插画与纯艺 · 完整横向对比：[https://zhumelo.com/tracks/visual-fashion](https://zhumelo.com/tracks/visual-fashion)
@@ -121,6 +140,10 @@
 | 帕森斯设计学院 (美国) | [服装设计与社会 (BFA / MFA Fashion Design)](https://zhumelo.com/programs/parsons-fashion-design) | BFA (4年) / MFA (2年) | 约 56,500 美元/年（≈41万人民币） | 2/5 | 本科 8-12 件综合视觉作品；硕士 3-5 个完整成衣系列（含面料实验与实拍 Lookbook） |
 | 纽约视觉艺术学院 (美国) | [插画作为视觉论文硕士 (MFA Illustration)](https://zhumelo.com/programs/sva-illustration-visual-essay) | MFA (2年) | 约 55,200 美元/年（≈40万人民币） | 3/5 | 15-20 张原创插画（必含至少 1 组连续叙事/绘本/故事板系列） |
 | 罗德岛设计学院 (美国) | [平面设计硕士 (MFA Graphic Design)](https://zhumelo.com/programs/risd-graphic-design-mfa) | MFA (2年 / 3年跨专业) | 约 61,500 美元/年（≈44万人民币） | 5/5 | 10-20 件视觉、字体排版、出版物、动态或代码设计作品 |
+| 格拉斯哥艺术学院 (英国) | [视觉传达设计硕士](https://zhumelo.com/programs/gsa-communication-design) | MDes (1年 / 2年可选) | 约 25,800 英镑/年（≈23.5万人民币） | 3/5 | 4 个高质量平面/插画/动态视觉项目 |
+| 伦敦艺术大学 · 中央圣马丁学院 (英国) | [服装设计硕士 (CSM MA Fashion)](https://zhumelo.com/programs/ual-csm-fashion) | MA (18个月 · 4学期) | 约 32,260 英镑（总学费分期，≈30万人民币） | 2/5 | 3–4 个完整系列（含立裁、面料改造与成衣实拍） |
+| 南安普顿大学温彻斯特艺术学院 (英国) | [视觉传达设计硕士](https://zhumelo.com/programs/wsa-communication-design) | MA (1年) | 约 25,200 英镑/年（≈23万人民币） | 4/5 | 3–4 个视觉、品牌、交互或编辑设计项目 |
+| 芝加哥艺术学院 (美国) | [视觉传达设计艺术硕士 (MFA)](https://zhumelo.com/programs/saic-visual-communication) | MFA (2年) | 约 56,500 美元/年（≈41万人民币/年） | 4/5 | 15–20 件/页精选视觉、字体、动态与跨媒介作品 |
 
 ## 按国家/地区选校汇总
 - [英国艺术与音乐留学指南](https://zhumelo.com/destinations/uk) — 约 17万 – 37万 人民币/年 · 硕士 1年–15个月（少数专业 2年）
@@ -142,6 +165,12 @@
 - [UCL Bartlett vs AA 建筑联盟 vs 哈佛 GSD（全球顶级建筑硕士作品集对比）](https://zhumelo.com/compare/ucl-bartlett-vs-aa-gsd)
 - [RISD 罗德岛 vs Parsons 帕森斯 vs Pratt 普瑞特（美国三大设计名校对比）](https://zhumelo.com/compare/risd-vs-parsons-pratt)
 - [香港理工 PolyU MDes vs 英国 1 年制交互/UX 硕士（RCA / UAL 对比）](https://zhumelo.com/compare/polyu-vs-uk-ux)
+- [中央圣马丁 CSM vs 伦敦传媒 LCC vs 皇艺 RCA：伦敦三大顶流学院怎么选才不申错风格？](https://zhumelo.com/compare/csm-vs-lcc-vs-rca)
+- [格拉斯哥 GSA vs 爱丁堡 ECA vs 拉夫堡：30–45 万英国非伦敦设计/交互硕士怎么选？](https://zhumelo.com/compare/gsa-vs-eca-vs-loughborough)
+- [UMich MSI vs Cornell MPS IS vs 东北大学 EXD：北美转专业 UX/HCI 找工哪家强？](https://zhumelo.com/compare/umich-vs-cornell-vs-northeastern-hci)
+- [萨凡纳 SCAD vs 帕森斯 Parsons vs 普瑞特 Pratt：美国商业设计与交互硕士性价比对比](https://zhumelo.com/compare/scad-vs-parsons-vs-pratt)
+- [埃因霍温 DAE vs 代尔夫特 TU Delft vs 德国包豪斯：欧陆高性价比设计硕士怎么选？](https://zhumelo.com/compare/dae-vs-tu-delft-vs-bauhaus)
+- [CalArts vs USC vs NFTS：全球顶尖动画与数字影视硕士风格、总账与就业全对比](https://zhumelo.com/compare/calarts-vs-usc-vs-nfts-animation)
 
 ## 跨专业转轨路线
 - [计算机 / 软件工程 / 电子信息 → 人机交互 (HCI) / UX / 交互设计](https://zhumelo.com/cross-major/cs-to-hci)
@@ -150,6 +179,8 @@
 - [建筑学 / 风景园林 / 工业设计 → 交互设计 / 服务设计 / 空间计算 UX](https://zhumelo.com/cross-major/architecture-to-ux)
 - [商科 / 市场营销 / 传媒 / 人文社科 → 服务设计 / 用户体验研究 / 时尚与设计管理](https://zhumelo.com/cross-major/business-to-service-design)
 - [在职产品经理 / 交互设计师 / 工程师 → 1年制高浓缩名校 / 北美 STEM 职业跃迁](https://zhumelo.com/cross-major/working-professional-ux)
+- [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
+- [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
 ## 深度攻略
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
