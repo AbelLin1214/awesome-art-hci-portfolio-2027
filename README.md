@@ -13,6 +13,8 @@
 - **2027/2028 全球申请 DDL 实时倒计时（支持导出 .ics 日历）**：https://zhumelo.com/ddl
 - **免费选校定位与双非/跨专业准备度自测**：https://zhumelo.com/evaluate
 - **海外院校库（30 所 / 44 个项目，含过来人真话雷达）**：https://zhumelo.com/schools
+- **开放结构化 CSV 数据集（44 个项目学费/真实总账/双非门槛/截稿/防机构味）**：[data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
+- **AI 爬虫与知识库全文索引（llms-full.txt）**：https://zhumelo.com/llms-full.txt
 - **高频双校横向 PK 对比**：https://zhumelo.com/compare
 - **零基础 / 理工 / 商科跨专业指南**：https://zhumelo.com/cross-major
 
