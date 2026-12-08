@@ -195,6 +195,7 @@
 - [HCI 硕士面试与北美/国内大厂 UX 找工通关：作品集宣讲（Portfolio Presentation）与白板设计实战](https://zhumelo.com/guides/ux-hci-interview-portfolio-presentation-whiteboard)
 - [欧陆/北欧设计硕士“课程描述（Course Description）”怎么写？为什么高均分照样被 TU Delft / 米兰理工拒审？](https://zhumelo.com/guides/europe-nordic-tuition-free-course-matching-guide)
 - [零基础作品集第一个项目怎么开题？避开 8 个烂大街选题的实战框架](https://zhumelo.com/guides/art-portfolio-first-project-topic-selection)
+- [作品集里能用 Midjourney / AI 工具吗？2027/2028 皇艺 RCA / 伦艺 UAL 红绿灯规则与 AI Disclosure 声明模板](https://zhumelo.com/guides/ai-tools-in-art-portfolio-policy-2027)
 - [双非/计算机转交互设计 (HCI/UX) 留学选校与作品集全攻略（2027/2028）](https://zhumelo.com/guides/cs-to-hci-interaction-design-guide)
 - [技术美术 (TA) 与游戏设计研究生留学：院校对比与 Shader/管线作品集要求](https://zhumelo.com/guides/technical-art-game-design-master-guide)
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
