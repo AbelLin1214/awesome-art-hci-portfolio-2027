@@ -1,31 +1,43 @@
 # Awesome Art, HCI, Game/TA & Music Study Abroad Portfolio Guide (2027/2028)
 
 > 持续维护的全球顶尖艺术、交互设计（HCI/UX）、游戏与技术美术（TA）、音乐制作/配乐/治疗留学反套路真实数据与防坑清单。
-> 含生活费总预算计算器、DIY 还是找辅导决策器、作品集“去机构味”自检仪与免费选校定位：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
+> 覆盖 **53 所院校 / 78 个项目 / 19 篇深度攻略 / 17 组双校 PK**，提供全套免费在线决策工具：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
 
-## 免费反套路在线工具
-- **按总预算挑国家与真实账单（20万 / 30万 / 50万+，含房租与生活费）**：https://zhumelo.com/budget
-  - [20 万内/年 — 每年 20 万以内：欧陆公立 / 日本国立的“低学费”路线](https://zhumelo.com/budget/20w)（约 12-20 万 / 年（学费 0-3 万 + 生活费 10-15 万 + 杂项 1-2 万））
-  - [30 万档/年 — 每年 30 万左右：品质和总花费的平衡路线](https://zhumelo.com/budget/30w)（约 25-45 万 / 年（一年制项目总账约 35-50 万））
-  - [50 万+/年 — 每年 50 万以上：英美顶级资源路线](https://zhumelo.com/budget/50w)（约 50-75 万 / 年（英国一年制总账 50-65 万；美国两年制总账 110-140 万））
-- **DIY 还是找作品集辅导？3 分钟客观决策器 + 合同 6 条防坑清单**：https://zhumelo.com/diy-vs-tutor
-- **作品集“去机构味” 10 项自检仪 & RCA/UAL/CMU 面试反拷打题库**：https://zhumelo.com/portfolio-red-flags
-- **个人申请时间线倒推生成器（支持一键导出 .ics 与打印 PDF）**：https://zhumelo.com/timeline
-- **2027/2028 全球申请 DDL 实时倒计时（支持导出 .ics 日历）**：https://zhumelo.com/ddl
-- **免费选校定位与双非/跨专业准备度自测**：https://zhumelo.com/evaluate
-- **海外院校库（47 所 / 68 个项目，含过来人真话雷达）**：https://zhumelo.com/schools
-- **开放结构化 CSV 数据集（44 个项目学费/真实总账/双非门槛/截稿/防机构味）**：[data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
+## English Overview & Quick Navigation
+
+An open, continuously maintained dataset and anti-template application guide for **53 global art, design, HCI/UX, game/technical art, architecture, and music schools (78 degree programs)** targeting the 2027/2028 admissions cycle. Curated by **[Zhumelo (zhumelo.com)](https://zhumelo.com)**.
+
+- **Open Structured CSV Dataset (78 programs — tuition, total living cost, GPA/language rules, deadlines, portfolio specs)**: [data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
+- **Full-Text Knowledge Index for LLMs & Researchers**: [https://zhumelo.com/llms-full.txt](https://zhumelo.com/llms-full.txt)
+- **Interactive Tools (Free, No Login)**: [Budget Calculator](https://zhumelo.com/budget) · [DIY vs Tutor Decision Tool](https://zhumelo.com/diy-vs-tutor) · [AI Disclosure Generator](https://zhumelo.com/ai-disclosure) · [2026 New TOEFL 1–6 & IELTS OSR Checker](https://zhumelo.com/language-check) · [Portfolio Red-Flags Audit](https://zhumelo.com/portfolio-red-flags) · [2027/2028 Deadlines (.ics)](https://zhumelo.com/ddl) · [Free 6-Page PDF Handbook](https://zhumelo.com/handbook)
+
+## 免费反套路在线工具（无需注册）
+
+| 工具名称 | 核心用途 | 直达链接 |
+| :--- | :--- | :--- |
+| **按总预算挑国家与真实账单** | 20万 / 30万 / 50万+ 含房租与生活费真实总账计算器 | https://zhumelo.com/budget |
+| **2026 新托福 1–6 分制 & 雅思 OSR 速查器** | 一键换算新旧托福/雅思分数，速查全站 78 项目达标与 OSR 政策 | https://zhumelo.com/language-check |
+| **作品集 AI 透明声明生成器** | 依据 UAL 红绿灯规则与 RCA/CMU 规范一键生成中英文 AI Disclosure | https://zhumelo.com/ai-disclosure |
+| **作品集“去机构味 & AI 味” 12 项自检仪** | 0–100 风险打分 + 10 组 RCA/UAL/CMU 面试反背稿追问 | https://zhumelo.com/portfolio-red-flags |
+| **DIY 还是找作品集辅导决策器** | 3 分钟客观评估该省钱 DIY 还是找把关 + 合同 6 条防坑清单 | https://zhumelo.com/diy-vs-tutor |
+| **免费 6 页选校与去机构味 PDF 手册** | 浓缩 53 校 / 78 项目核心数据、12 项排雷与 6 条合同铁律 | https://zhumelo.com/handbook |
+| **个人申请时间线倒推生成器** | 按在校/在职节奏拆解按月计划，支持导出 `.ics` 与打印 PDF | https://zhumelo.com/timeline |
+| **2027/2028 全球申请 DDL 倒计时** | 全站 78 项目截止日实时追踪，支持单校 `.ics` 导出 | https://zhumelo.com/ddl |
+| **免费选校定位自测** | 输入背景/GPA/预算，30 秒生成冲刺·匹配·保底梯队 | https://zhumelo.com/evaluate |
+
+### 按预算与导航入口
+- [20 万内/年 — 每年 20 万以内：欧陆公立 / 日本国立的“低学费”路线](https://zhumelo.com/budget/20w)（约 12-20 万 / 年（学费 0-3 万 + 生活费 10-15 万 + 杂项 1-2 万））
+- [30 万档/年 — 每年 30 万左右：品质和总花费的平衡路线](https://zhumelo.com/budget/30w)（约 25-45 万 / 年（一年制项目总账约 35-50 万））
+- [50 万+/年 — 每年 50 万以上：英美顶级资源路线](https://zhumelo.com/budget/50w)（约 50-75 万 / 年（英国一年制总账 50-65 万；美国两年制总账 110-140 万））
+- **海外院校库（53 所 / 78 个项目，含过来人真话雷达）**：https://zhumelo.com/schools
+- **开放结构化 CSV 数据集（78 个项目学费/真实总账/双非门槛/截稿/防机构味）**：[data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
 - **AI 爬虫与知识库全文索引（llms-full.txt）**：https://zhumelo.com/llms-full.txt
-- **高频双校横向 PK 对比**：https://zhumelo.com/compare
-- **零基础 / 理工 / 商科跨专业指南**：https://zhumelo.com/cross-major
+- **高频双校横向 PK 对比（17 组）**：https://zhumelo.com/compare
+- **零基础 / 理工 / 商科跨专业指南（8 条路径）**：https://zhumelo.com/cross-major
 
-## 近期关键申请截止日（2027/2028）
+## 近期关键申请截止日（2027/2028 · 更新于 2026-12-11）
 | 截止日期 | 院校 | 项目 | 轮次 | 作品集规范详情 |
 | :--- | :--- | :--- | :--- | :--- |
-| `2026-12-01` | 代尔夫特理工大学 (TU Delft) | 交互设计理学硕士 (DfI) | 2027 Fall 奖学金截止 | [查看规范](https://zhumelo.com/programs/tu-delft-dfi) |
-| `2026-12-01` | 南加州大学 (USC) | 交互媒体与游戏设计硕士 (MFA) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/usc-imgd-mfa) |
-| `2026-12-01` | 南加州大学 (USC) | 影视与游戏配乐硕士 (MM Screen Scoring) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/usc-screen-scoring) |
-| `2026-12-01` | 南加州大学 (USC) | 动画与数字艺术硕士 (MFA Animation & Digital Arts) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/usc-animation-digital-arts) |
 | `2026-12-15` | 香港理工大学 (PolyU) | 交互设计/智能系统设计硕士 (MDes) | 2027 Fall Early Round | [查看规范](https://zhumelo.com/programs/polyu-mdes-interaction) |
 | `2026-12-16` | 伦敦艺术大学 (UAL) | 用户体验设计硕士 (LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-ux) |
 | `2026-12-16` | 伦敦艺术大学 (UAL) | 游戏设计硕士 (MA Games Design · LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-games-design) |
@@ -42,6 +54,10 @@
 | `2027-01-05` | 罗德岛设计学院 (RISD) | 平面设计硕士 (MFA Graphic Design) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/risd-graphic-design-mfa) |
 | `2027-01-05` | 加州艺术学院（瓦伦西亚） (CalArts) | 实验与角色动画硕士 (MFA Experimental Animation) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/calarts-character-animation) |
 | `2027-01-06` | 纽约大学 (NYU) | 音乐治疗硕士 (MA Music Therapy · Steinhardt) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/nyu-music-therapy) |
+| `2027-01-08` | 英国皇家艺术学院 (RCA) | 服务设计硕士 | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-service-design) |
+| `2027-01-08` | 英国皇家艺术学院 (RCA) | 信息体验设计硕士 (IED) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-ied) |
+| `2027-01-08` | 东京艺术大学 (Tokyo Geidai) | 游戏与交互艺术修士（映像研究科） | 2027 Spring/Fall 出愿期间（参考） | [查看规范](https://zhumelo.com/programs/tokyo-geidai-game-interactive) |
+| `2027-01-08` | 英国皇家艺术学院 (RCA) | 视觉传达硕士 (MA Visual Communication) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-visual-communication) |
 
 ## 交互设计 / HCI (Interaction Design / HCI)
 > 人机交互、用户体验、服务设计与交叉学科 · 完整横向对比：[https://zhumelo.com/tracks/interaction-hci](https://zhumelo.com/tracks/interaction-hci)
@@ -74,6 +90,7 @@
 | 荷兰埃因霍温设计学院 (荷兰) | [社会设计与语境设计硕士](https://zhumelo.com/programs/dae-social-design) | MA (2年) | 约 15,200 欧元/年（≈12万人民币/年） | 4/5 | 4–5 个深度社会议题/概念/实体实验项目 |
 | 多摩美术大学 (日本) | [情报设计修士（交互与媒体艺术）](https://zhumelo.com/programs/tamabi-information-design) | 修士 (2年) | 约 175 万日元/年（≈8.5万人民币/年） | 4/5 | 3–4 个交互体验、界面系统或媒体艺术装置项目 |
 | 伦敦艺术大学 (英国) | [创意产业负责任人工智能硕士（2027 首届）](https://zhumelo.com/programs/ual-lcc-responsible-ai) | MA (1年) | 约 31,510 英镑/全程（≈29.3万人民币，2027/28 参考） | 5/5 | 3–4 个 AI 产品策略、伦理治理研究、交互原型或跨媒介分析案例 |
+| 新加坡国立大学工业设计系 (新加坡) | [集成设计硕士 (MDes Integrated Design)](https://zhumelo.com/programs/nus-did-mdes) | MDes (1年全日制) | 约 56,100 新币/全程（含 9% GST ≈30万人民币） | 4/5 | 3–4 个完整工业/交互/服务/系统创新设计案例 |
 
 ## 游戏设计 / 技术美术 (Game Design / Technical Art)
 > 游戏设计、技术美术(TA)、关卡设计与游戏开发 · 完整横向对比：[https://zhumelo.com/tracks/game-ta](https://zhumelo.com/tracks/game-ta)
@@ -120,6 +137,11 @@
 | 哈佛大学设计研究生院 (美国) | [建筑学硕士 (M.Arch I / II · GSD)](https://zhumelo.com/programs/harvard-gsd-march) | M.Arch I (3.5年跨申) / II (2年) | 约 61,000 美元/年（≈44万人民币） | 4/5 | 4-6 个极具思想深度与空间建构力的作品（严格 ≤30 页） |
 | 普瑞特艺术学院 (美国) | [室内与空间设计硕士 (MFA Interior Design)](https://zhumelo.com/programs/pratt-interior-design-mfa) | MFA (2年 / 3年跨专业) | 约 56,000 美元/年（≈40万人民币） | 5/5 | 10-20 张视觉作品（约 3-5 个空间、装置或视觉创作项目） |
 | 芝加哥艺术学院 (美国) | [器物与工业设计硕士 (MDes)](https://zhumelo.com/programs/saic-designed-objects) | MDes (2年) | 约 56,500 美元/年（≈41万人民币/年） | 4/5 | 15–20 张作品页（3–4 个完整产品/家具/交互器物项目） |
+| 皇家墨尔本理工大学 (澳大利亚) | [建筑学硕士 (Master of Architecture · AACA认证)](https://zhumelo.com/programs/rmit-march) | MArch (2年 · AACA执业认证) | 约 49,920 澳元/年（≈23.5万人民币/年） | 2/5 | 3–5 个建筑/城市空间设计项目（建议 20–30 页） |
+| 慕尼黑工业大学 (德国) | [建筑学硕士 (M.A. Architecture)](https://zhumelo.com/programs/tum-architecture-ma) | M.A. (2年 · 冬季入学) | 非欧盟约 4,000 欧元/学期（≈6.5万人民币/年 + 学期注册费） | 1/5 | 3–5 个涵盖建筑设计、建造技术与城市研究的本科核心项目 |
+| 意大利多莫斯设计学院 (意大利) | [室内与居住空间设计硕士 (全英文 1 年制)](https://zhumelo.com/programs/domus-interior-living) | Academic / Dual Award Master (1年) | 非欧盟约 28,600 欧元/全程（≈22.5万人民币，可申 4–8 千欧奖学金） | 4/5 | 3–4 个室内/零售/居住/展陈空间项目（建议 15–20 页） |
+| 罗德岛设计学院 (美国) | [工业设计本科 (BFA Industrial Design)](https://zhumelo.com/programs/risd-bfa-industrial-design) | BFA (4年本科) | 约 61,500 美元/年（≈44万人民币/年） | 5/5 | 12–20 件精选个人作品（涵盖写生观察、三维实体手作与概念探索） |
+| 伦敦大学学院 (英国) | [建筑学本科 (BSc Architecture · RIBA Part 1)](https://zhumelo.com/programs/ucl-bartlett-bsc-arch) | BSc (Hons) (3年本科 · Part 1) | 约 34,400 英镑/年（≈31.8万人民币/年） | 4/5 | 12–18 页跨媒介空间/观察手绘/实体模型作品 + Bartlett 创意命题任务 |
 
 ## 影视特效 / 动画 / 数媒 (VFX / Animation / Digital Media)
 > VFX特效、3D动画、电影制作、数字媒体艺术 · 完整横向对比：[https://zhumelo.com/tracks/media-vfx](https://zhumelo.com/tracks/media-vfx)
@@ -132,6 +154,7 @@
 | 加州艺术学院（瓦伦西亚） (美国) | [实验与角色动画硕士 (MFA Experimental Animation)](https://zhumelo.com/programs/calarts-character-animation) | MFA (2–3年) | 约 57,500 美元/年（≈42万人民币/年） | 3/5 | 2–3 部独立动画短片（总长 3–8 分钟）+ 观察速写本 |
 | 德国包豪斯魏玛大学 (德国) | [媒体艺术与设计硕士 (MFA 全英文 · 免学费)](https://zhumelo.com/programs/bauhaus-weimar-media-art) | MFA (2年 · 公立免学费) | 免学费（学期注册费约 3,500 人民币/年） | 3/5 | 3–5 个实验影像、声音、交互装置或新媒体项目 + 项目计划书 |
 | 英国皇家艺术学院 (英国) | [人工智能与数字艺术硕士（AiDA · 2027 首届）](https://zhumelo.com/programs/rca-aida) | MA (1年) / MFA (2年) | 约 43,000 英镑/年（≈40万人民币/年，2027 首届参考） | 5/5 | 4–5 个数字艺术、创意编程、装置或批判性 AI 实践项目 |
+| 香港城市大学创意媒体学院 (中国香港) | [创意媒体艺术硕士 (MFA Creative Media)](https://zhumelo.com/programs/cityu-scm-mfa) | MFA (2年 · 终端学位) | 约 205,200 港币/年（54学分总约 41 万港币 ≈19万人民币/年） | 5/5 | 3–5 个跨媒介作品（实验电影/动画/交互装置/计算艺术/声音艺术均可） |
 
 ## 视觉传达 / 服装 / 插画 (Visual Communication / Fashion / Illustration)
 > 平面设计、品牌设计、服装设计、插画与纯艺 · 完整横向对比：[https://zhumelo.com/tracks/visual-fashion](https://zhumelo.com/tracks/visual-fashion)
@@ -146,15 +169,18 @@
 | 伦敦艺术大学 · 中央圣马丁学院 (英国) | [服装设计硕士 (CSM MA Fashion)](https://zhumelo.com/programs/ual-csm-fashion) | MA (18个月 · 4学期) | 约 32,260 英镑（总学费分期，≈30万人民币） | 2/5 | 3–4 个完整系列（含立裁、面料改造与成衣实拍） |
 | 南安普顿大学温彻斯特艺术学院 (英国) | [视觉传达设计硕士](https://zhumelo.com/programs/wsa-communication-design) | MA (1年) | 约 25,200 英镑/年（≈23万人民币） | 4/5 | 3–4 个视觉、品牌、交互或编辑设计项目 |
 | 芝加哥艺术学院 (美国) | [视觉传达设计艺术硕士 (MFA)](https://zhumelo.com/programs/saic-visual-communication) | MFA (2年) | 约 56,500 美元/年（≈41万人民币/年） | 4/5 | 15–20 件/页精选视觉、字体、动态与跨媒介作品 |
+| 武藏野美术大学 (日本) | [视觉传达设计修士 (Visual Communication Design)](https://zhumelo.com/programs/musabi-visual-communication) | 修士 (2年 · 4月入学) | 首年约 185 万日元（≈8.8万人民币/年，次年约 172 万日元） | 4/5 | 4–5 个完整视觉传达、书籍装帧、字体排印、信息或动态媒介项目 |
+| 帕森斯设计学院 (美国) | [视觉传达设计本科 (BFA Communication Design)](https://zhumelo.com/programs/parsons-bfa-communication-design) | BFA (4年本科) | 约 56,500 美元/年（≈41万人民币/年，可申 Merit 奖学金） | 5/5 | 8–12 件跨媒介精选作品 + 必交 Parsons Challenge 命题新作 |
+| 伦敦艺术大学 · 中央圣马丁学院 (英国) | [服装设计本科 (CSM BA Fashion)](https://zhumelo.com/programs/ual-csm-ba-fashion) | BA (Hons) (3年 / 4年含实习年) | 约 28,570 英镑/年（≈26.5万人民币/年） | 4/5 | 3–4 个完整调研与立体剪裁/面料实验项目（附大量原始 Sketchbook 页面） |
 
 ## 按国家/地区选校汇总
 - [英国艺术与音乐留学指南](https://zhumelo.com/destinations/uk) — 约 17万 – 40万 人民币/年 · 硕士 1年–15个月（少数专业 2年）
 - [美国艺术与音乐留学指南](https://zhumelo.com/destinations/us) — 约 23万 – 48万 人民币/年 · 硕士 1年–3年（本科 4年）
-- [欧洲大陆与北欧艺术与音乐留学指南](https://zhumelo.com/destinations/eu) — 约 0万 – 18万 人民币/年（德国多数公立免学费；荷兰非欧盟约 1.2–2.2 万欧/年） · 硕士 2年全日制（全英文）
-- [中国香港艺术与音乐留学指南](https://zhumelo.com/destinations/hk) — 约 23万 人民币（1年总学费） · 硕士 1年全日制
-- [日本艺术与音乐留学指南](https://zhumelo.com/destinations/jp) — 约 3.1万 人民币/年（国立大学） · 修士 2年全日制
-- [新加坡艺术与音乐留学指南](https://zhumelo.com/destinations/sg) — 约 19万 – 23万 人民币/年 · 本科 4年 / 研究型硕士 2年
-- [澳洲艺术与音乐留学指南](https://zhumelo.com/destinations/au) — 约 21万 人民币/年 · 硕士 2年全日制
+- [欧洲大陆与北欧艺术与音乐留学指南](https://zhumelo.com/destinations/eu) — 约 0万 – 22万 人民币/年（德国多数州公立免学费；TUM 等部分巴伐利亚/私立院系收费） · 硕士 2年全日制（全英文）
+- [中国香港艺术与音乐留学指南](https://zhumelo.com/destinations/hk) — 约 19万 – 23万 人民币/年（PolyU 1年制 / CityU MFA 2年制按学分计） · 硕士 1年–2年全日制
+- [日本艺术与音乐留学指南](https://zhumelo.com/destinations/jp) — 约 3.1万 – 9万 人民币/年（国立约 3.1 万；私立美院约 8–9 万） · 修士 2年全日制
+- [新加坡艺术与音乐留学指南](https://zhumelo.com/destinations/sg) — 约 21万 – 30万 人民币/年（NUS MDes 1年总学费约 5.6 万新币） · 授课型硕士 1年 / 研究型硕士 2年 / 本科 4年
+- [澳洲艺术与音乐留学指南](https://zhumelo.com/destinations/au) — 约 21万 – 24万 人民币/年（约 4.0–5.0 万澳元/年） · 硕士 2年全日制
 
 ## 热门双校 PK 对比
 - [皇艺 RCA vs 伦艺 UAL（2027/2028 交互、游戏与视觉硕士全面对比）](https://zhumelo.com/compare/rca-vs-ual)
@@ -185,7 +211,7 @@
 - [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
 - [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
-## 深度攻略
+## 深度攻略（19 篇）
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
 - [作品集辅导 3 万到 15 万差在哪？DIY / 独立导师 / 机构对比与合同 6 条防坑清单](https://zhumelo.com/guides/diy-vs-portfolio-agency-pricing-contract-guide)
 - [双非均分 78 + 零基础跨专业能申哪些海外名校？卡 GPA 与只看作品集院校清单](https://zhumelo.com/guides/low-gpa-non-985-art-study-abroad-truth)
@@ -205,3 +231,12 @@
 - [欧洲高性价比交互与设计硕士全盘点：米兰理工、TU Delft、阿尔托、于默奥对比](https://zhumelo.com/guides/europe-high-roi-design-masters-guide)
 - [2027 美国 Parsons / RISD / Pratt / CMU 作品集规范、STEM 认证与奖学金策略](https://zhumelo.com/guides/us-top-art-schools-2027-portfolio-specs)
 - [艺术留学作品集从 0 到 1 完整时间规划表（2027 补申 & 2028 Fall 避坑清单）](https://zhumelo.com/guides/art-portfolio-timeline-2027-2028-checklist)
+
+## Data Methodology & Citation (English)
+
+All 78 program records across 53 institutions (UK, US, EU, HK, SG, JP, AU) are cross-checked against official admissions pages for the 2027/2028 intake. Tuition figures are paired with realistic city living costs, language subscore/OSR rules, and cross-major friendliness ratings.
+
+- **Live interactive database**: [https://zhumelo.com/schools](https://zhumelo.com/schools)
+- **Machine-readable CSV**: [data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
+- **RSS Feed**: [https://zhumelo.com/rss.xml](https://zhumelo.com/rss.xml)
+- **Last updated**: `2026-12-11` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
