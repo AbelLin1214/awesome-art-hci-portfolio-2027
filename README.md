@@ -1,7 +1,7 @@
 # Awesome Art, HCI, Game/TA & Music Study Abroad Portfolio Guide (2027/2028)
 
 > 持续维护的全球顶尖艺术、交互设计（HCI/UX）、游戏与技术美术（TA）、音乐制作/配乐/治疗留学反套路真实数据与防坑清单。
-> 覆盖 **53 所院校 / 78 个项目 / 19 篇深度攻略 / 17 组双校 PK**，提供全套免费在线决策工具：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
+> 覆盖 **53 所院校 / 78 个项目 / 23 篇深度攻略 / 17 组双校 PK**，提供全套免费在线决策工具：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
 
 ## English Overview & Quick Navigation
 
@@ -35,7 +35,7 @@ An open, continuously maintained dataset and anti-template application guide for
 - **高频双校横向 PK 对比（17 组）**：https://zhumelo.com/compare
 - **零基础 / 理工 / 商科跨专业指南（8 条路径）**：https://zhumelo.com/cross-major
 
-## 近期关键申请截止日（2027/2028 · 更新于 2026-12-11）
+## 近期关键申请截止日（2027/2028 · 更新于 2026-12-15）
 | 截止日期 | 院校 | 项目 | 轮次 | 作品集规范详情 |
 | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-15` | 香港理工大学 (PolyU) | 交互设计/智能系统设计硕士 (MDes) | 2027 Fall Early Round | [查看规范](https://zhumelo.com/programs/polyu-mdes-interaction) |
@@ -211,11 +211,14 @@ An open, continuously maintained dataset and anti-template application guide for
 - [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
 - [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
-## 深度攻略（19 篇）
+## 深度攻略（23 篇）
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
 - [作品集辅导 3 万到 15 万差在哪？DIY / 独立导师 / 机构对比与合同 6 条防坑清单](https://zhumelo.com/guides/diy-vs-portfolio-agency-pricing-contract-guide)
 - [双非均分 78 + 零基础跨专业能申哪些海外名校？卡 GPA 与只看作品集院校清单](https://zhumelo.com/guides/low-gpa-non-985-art-study-abroad-truth)
 - [20 万 / 30 万 / 50 万总预算艺术留学真实账单：含生活费、材料费与欧陆免学费隐性成本](https://zhumelo.com/guides/budget-20w-30w-50w-art-study-abroad-bill)
+- [皇艺 RCA 2 分钟视频自述与 300 词 Written Statement 怎么写？不背稿的高分结构拆解](https://zhumelo.com/guides/rca-research-proposal-2min-video-guide)
+- [技术美术（TA）留学与大厂求职作品集拆解：为什么“节点连连看”必挂，手写 Shader 与工具链怎么展示？](https://zhumelo.com/guides/game-ta-shader-portfolio-breakdown)
+- [距离截稿只剩 4 个月：硬赶今年补申，还是 Gap 一年冲顶校？用 5 项硬指标做决定](https://zhumelo.com/guides/art-study-abroad-gap-year-vs-rush-application)
 - [作品集排版与叙事 6 个致命误区：为什么你的 20 页 PDF 招生官 30 秒就划走了？](https://zhumelo.com/guides/art-portfolio-layout-storytelling-mistakes)
 - [艺术留学雅思/托福时间陷阱：哪些院校递交作品集就卡语言，哪些能后补或配语言班？](https://zhumelo.com/guides/art-study-abroad-ielts-toefl-timeline-trap)
 - [HCI 硕士面试与北美/国内大厂 UX 找工通关：作品集宣讲（Portfolio Presentation）与白板设计实战](https://zhumelo.com/guides/ux-hci-interview-portfolio-presentation-whiteboard)
@@ -223,6 +226,7 @@ An open, continuously maintained dataset and anti-template application guide for
 - [零基础作品集第一个项目怎么开题？避开 8 个烂大街选题的实战框架](https://zhumelo.com/guides/art-portfolio-first-project-topic-selection)
 - [作品集里能用 Midjourney / AI 工具吗？2027/2028 皇艺 RCA / 伦艺 UAL 红绿灯规则与 AI Disclosure 声明模板](https://zhumelo.com/guides/ai-tools-in-art-portfolio-policy-2027)
 - [英国 PSW 2027 年 1 月起正式缩水至 18 个月：艺术生留英、Freelance 与选校如何重算账？](https://zhumelo.com/guides/uk-psw-18-months-2027-art-study-abroad-impact)
+- [AI 时代 HCI / UX 作品集怎么升级？为什么 Persona + Wireframe 失灵，AI Agent 交互项目怎么做](https://zhumelo.com/guides/ai-agent-hci-ux-portfolio-upgrade-2027)
 - [双非/计算机转交互设计 (HCI/UX) 留学选校与作品集全攻略（2027/2028）](https://zhumelo.com/guides/cs-to-hci-interaction-design-guide)
 - [技术美术 (TA) 与游戏设计研究生留学：院校对比与 Shader/管线作品集要求](https://zhumelo.com/guides/technical-art-game-design-master-guide)
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
@@ -239,4 +243,4 @@ All 78 program records across 53 institutions (UK, US, EU, HK, SG, JP, AU) are c
 - **Live interactive database**: [https://zhumelo.com/schools](https://zhumelo.com/schools)
 - **Machine-readable CSV**: [data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
 - **RSS Feed**: [https://zhumelo.com/rss.xml](https://zhumelo.com/rss.xml)
-- **Last updated**: `2026-12-11` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
+- **Last updated**: `2026-12-15` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
