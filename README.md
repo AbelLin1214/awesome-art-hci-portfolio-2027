@@ -1,7 +1,7 @@
 # Awesome Art, HCI, Game/TA & Music Study Abroad Portfolio Guide (2027/2028)
 
 > 持续维护的全球顶尖艺术、交互设计（HCI/UX）、游戏与技术美术（TA）、音乐制作/配乐/治疗留学反套路真实数据与防坑清单。
-> 覆盖 **53 所院校 / 78 个项目 / 23 篇深度攻略 / 17 组双校 PK**，提供全套免费在线决策工具：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
+> 覆盖 **53 所院校 / 78 个项目 / 24 篇深度攻略 / 17 组双校 PK**，提供全套免费在线决策工具：[**逐梦录 Zhumelo (zhumelo.com)**](https://zhumelo.com)
 
 ## English Overview & Quick Navigation
 
@@ -35,16 +35,9 @@ An open, continuously maintained dataset and anti-template application guide for
 - **高频双校横向 PK 对比（17 组）**：https://zhumelo.com/compare
 - **零基础 / 理工 / 商科跨专业指南（8 条路径）**：https://zhumelo.com/cross-major
 
-## 近期关键申请截止日（2027/2028 · 更新于 2026-12-15）
+## 近期关键申请截止日（2027/2028 · 更新于 2026-12-18）
 | 截止日期 | 院校 | 项目 | 轮次 | 作品集规范详情 |
 | :--- | :--- | :--- | :--- | :--- |
-| `2026-12-15` | 香港理工大学 (PolyU) | 交互设计/智能系统设计硕士 (MDes) | 2027 Fall Early Round | [查看规范](https://zhumelo.com/programs/polyu-mdes-interaction) |
-| `2026-12-16` | 伦敦艺术大学 (UAL) | 用户体验设计硕士 (LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-ux) |
-| `2026-12-16` | 伦敦艺术大学 (UAL) | 游戏设计硕士 (MA Games Design · LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-games-design) |
-| `2026-12-16` | 伦敦艺术大学 (UAL) | 动画硕士 (MA Animation · LCC) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-lcc-animation) |
-| `2026-12-16` | 伦敦艺术大学 · 中央圣马丁学院 (UAL CSM) | 工业设计与系统创新硕士 (CSM) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-csm-industrial-design) |
-| `2026-12-16` | 伦敦艺术大学 · 中央圣马丁学院 (UAL CSM) | 服装设计硕士 (CSM MA Fashion) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/ual-csm-fashion) |
-| `2026-12-16` | 伦敦艺术大学 (UAL) | 创意产业负责任人工智能硕士（2027 首届） | 2027 Fall Round 1（2027 首届首轮） | [查看规范](https://zhumelo.com/programs/ual-lcc-responsible-ai) |
 | `2027-01-04` | 阿尔托大学 (Aalto) | 协同与工业设计 / 新媒体交互硕士 | 2027 Fall 统一申请截止 | [查看规范](https://zhumelo.com/programs/aalto-collaborative-industrial) |
 | `2027-01-05` | 帕森斯设计学院 (Parsons) | 设计与科技硕士 (MFA DT) | 2027 Fall Priority（含奖学金优先） | [查看规范](https://zhumelo.com/programs/parsons-mfa-dt) |
 | `2027-01-05` | 罗德岛设计学院 (RISD) | 工业设计与交互体验硕士 (MID) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/risd-mid-interaction) |
@@ -58,6 +51,13 @@ An open, continuously maintained dataset and anti-template application guide for
 | `2027-01-08` | 英国皇家艺术学院 (RCA) | 信息体验设计硕士 (IED) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-ied) |
 | `2027-01-08` | 东京艺术大学 (Tokyo Geidai) | 游戏与交互艺术修士（映像研究科） | 2027 Spring/Fall 出愿期间（参考） | [查看规范](https://zhumelo.com/programs/tokyo-geidai-game-interactive) |
 | `2027-01-08` | 英国皇家艺术学院 (RCA) | 视觉传达硕士 (MA Visual Communication) | 2027 Fall Round 1 | [查看规范](https://zhumelo.com/programs/rca-visual-communication) |
+| `2027-01-08` | 英国皇家艺术学院 (RCA) | 人工智能与数字艺术硕士（AiDA · 2027 首届） | 2027 Fall Round 1（2027 首届优先轮） | [查看规范](https://zhumelo.com/programs/rca-aida) |
+| `2027-01-10` | 芝加哥艺术学院 (SAIC) | 器物与工业设计硕士 (MDes) | 2027 Fall Priority 奖学金轮 | [查看规范](https://zhumelo.com/programs/saic-designed-objects) |
+| `2027-01-10` | 芝加哥艺术学院 (SAIC) | 视觉传达设计艺术硕士 (MFA) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/saic-visual-communication) |
+| `2027-01-10` | 武藏野美术大学 (武藏野美大) | 视觉传达设计修士 (Visual Communication Design) | 2027/28 (4月入学) 留学生入试主力出愿 | [查看规范](https://zhumelo.com/programs/musabi-visual-communication) |
+| `2027-01-12` | 卡耐基梅隆大学 (CMU) | 人机交互硕士 (MHCI) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/cmu-mhci) |
+| `2027-01-12` | 多摩美术大学 (多摩美) | 情报设计修士（交互与媒体艺术） | 2027 Fall 秋季入试（次年 4 月入学） | [查看规范](https://zhumelo.com/programs/tamabi-information-design) |
+| `2027-01-14` | 伦敦艺术大学 · 中央圣马丁学院 (UAL CSM) | 服装设计本科 (CSM BA Fashion) | 2027 Fall UCAS 均等审理截稿 | [查看规范](https://zhumelo.com/programs/ual-csm-ba-fashion) |
 
 ## 交互设计 / HCI (Interaction Design / HCI)
 > 人机交互、用户体验、服务设计与交叉学科 · 完整横向对比：[https://zhumelo.com/tracks/interaction-hci](https://zhumelo.com/tracks/interaction-hci)
@@ -211,7 +211,7 @@ An open, continuously maintained dataset and anti-template application guide for
 - [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
 - [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
-## 深度攻略（23 篇）
+## 深度攻略（24 篇）
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
 - [作品集辅导 3 万到 15 万差在哪？DIY / 独立导师 / 机构对比与合同 6 条防坑清单](https://zhumelo.com/guides/diy-vs-portfolio-agency-pricing-contract-guide)
 - [双非均分 78 + 零基础跨专业能申哪些海外名校？卡 GPA 与只看作品集院校清单](https://zhumelo.com/guides/low-gpa-non-985-art-study-abroad-truth)
@@ -227,6 +227,7 @@ An open, continuously maintained dataset and anti-template application guide for
 - [作品集里能用 Midjourney / AI 工具吗？2027/2028 皇艺 RCA / 伦艺 UAL 红绿灯规则与 AI Disclosure 声明模板](https://zhumelo.com/guides/ai-tools-in-art-portfolio-policy-2027)
 - [英国 PSW 2027 年 1 月起正式缩水至 18 个月：艺术生留英、Freelance 与选校如何重算账？](https://zhumelo.com/guides/uk-psw-18-months-2027-art-study-abroad-impact)
 - [AI 时代 HCI / UX 作品集怎么升级？为什么 Persona + Wireframe 失灵，AI Agent 交互项目怎么做](https://zhumelo.com/guides/ai-agent-hci-ux-portfolio-upgrade-2027)
+- [2027 影视配乐与游戏音频作品集怎么赢？Wwise / FMOD 互动实机录屏 + Suno / Udio AI 红线拆解](https://zhumelo.com/guides/film-scoring-game-audio-demo-reel-guide)
 - [双非/计算机转交互设计 (HCI/UX) 留学选校与作品集全攻略（2027/2028）](https://zhumelo.com/guides/cs-to-hci-interaction-design-guide)
 - [技术美术 (TA) 与游戏设计研究生留学：院校对比与 Shader/管线作品集要求](https://zhumelo.com/guides/technical-art-game-design-master-guide)
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
@@ -243,4 +244,4 @@ All 78 program records across 53 institutions (UK, US, EU, HK, SG, JP, AU) are c
 - **Live interactive database**: [https://zhumelo.com/schools](https://zhumelo.com/schools)
 - **Machine-readable CSV**: [data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
 - **RSS Feed**: [https://zhumelo.com/rss.xml](https://zhumelo.com/rss.xml)
-- **Last updated**: `2026-12-15` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
+- **Last updated**: `2026-12-18` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
