@@ -4,9 +4,13 @@
 
 **[按学校生成清单](https://zhumelo.com/checklist?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=open_tool)** · [下载或复制 Markdown 核对单](./data/portfolio-submission-checklist.md) · [查看 6 页打印手册](https://zhumelo.com/handbook?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=handbook) · [项目数据 CSV](./data/programs-2027-2028.csv)
 
+[按方向下载选校表](https://zhumelo.com/schools?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=download_by_track#dataset) · [查列名和示例代码](./data/README.md)
+
 ## 先查容易漏掉的材料
 
 [一份课程作业如何拆给港理工、米理和 CMU](https://zhumelo.com/guides/polyu-polimi-cmu-hci-portfolio-2027?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=joint_guide) · [直接勾选这三校的材料](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cpolimi-digital-interaction%2Ccmu-mhci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=joint_tool)
+
+[伦艺 LCC 三专业页数与件数自查](https://zhumelo.com/guides/ual-lcc-portfolio-2027?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=lcc_guide) · [直接核对 UX、游戏与动画材料](https://zhumelo.com/checklist?programs=ual-lcc-ux%2Cual-lcc-games-design%2Cual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=lcc_tool)
 
 | 项目 | 核对提示 | 原文 |
 | --- | --- | --- |
@@ -14,10 +18,13 @@
 | [Polimi · 数字与交互设计硕士](https://zhumelo.com/checklist?programs=polimi-digital-interaction&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=polimi-digital-interaction) | 外部链接不参与评审。请把关键状态、交互过程和测试结果放进不超过 20 MB 的提交文件。2027 秋建筑与设计常规轮截至 1 月 28 日 23:59（意大利时间）。 | [米理建筑与设计类申请日历](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines) · [作品集要求及非设计背景替代材料](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office) · [学历与地区成绩要求](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements) |
 | [CMU · 人机交互硕士 (MHCI)](https://zhumelo.com/checklist?programs=cmu-mhci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=cmu-mhci) | 2027–28 届的作品样例为选交，可以是研究报告、代码仓库或设计案例。1 分钟本人出镜视频和 3 封推荐信为必交材料。申请截至 2027 年 1 月 15 日美东时间 15:00。 | [CMU MHCI 本季材料清单和视频题目](https://hcii.cmu.edu/academics/mhci/admissions) |
 | [NYU · 游戏设计艺术硕士 (MFA)](https://zhumelo.com/checklist?programs=nyu-game-design-mfa&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=nyu-game-design-mfa) | 可交 1–2 个创意项目，形式不限于电子游戏。2027 秋 MFA 截止日是 2026 年 12 月 1 日，1 月公布的本科轮次不适用。下一季请等学校更新。 | [NYU Game Center 本科与硕士截止日](https://tisch.nyu.edu/game-center/application-requirements) · [Tisch 研究生要求，查看 Game Design 栏](https://tisch.nyu.edu/admissions/graduate-admissions) |
+| [UAL · 用户体验设计硕士 (LCC)](https://zhumelo.com/checklist?programs=ual-lcc-ux&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-ux) | 最多 20 页、5 个项目，第一页是 2–3 分钟英语出镜视频，计入总页数。2027 秋二轮网申截至 2 月 17 日，视频和作品集最晚 3 月 3 日交，两次均为英国时间 13:00。 | [UAL LCC 用户体验设计招生与视频任务](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-user-experience-design-lcc) |
+| [UAL · 动画硕士 (MA Animation · LCC)](https://zhumelo.com/checklist?programs=ual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-animation) | 不能。MA Animation 只收两件独立完成的作品，直接上传 PebblePad。第一件须为完整动画，第二件要体现想继续探索的方向。2027 秋二轮网申 2 月 17 日截止，作品最晚 3 月 3 日交，英国时间 13:00。 | [UAL LCC 动画硕士文件与作品要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-animation-lcc) |
+| [UAL · 游戏设计硕士 (MA Games Design · LCC)](https://zhumelo.com/checklist?programs=ual-lcc-games-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-games-design) | 至少 5 个项目。视频任务放在第一页，全部内容最多 10 页。建议附可玩内容，展示设计、交互或编程能力。2027 秋二轮网申 2 月 17 日截止，视频和作品集最晚 3 月 3 日交，均为英国时间 13:00。 | [UAL LCC 游戏设计项目数量、视频和评审要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc) |
 
 上表核对日期为 2026-12-22。工具可匿名使用，支持在浏览器保存进度文件、打印或分享选校组合。要讨论自己的时间、预算或作品，可以在清单末尾自愿 [提交文字咨询](https://zhumelo.com/checklist?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=inquiry#inquiry)。
 
-常用组合 · [港英交互联申](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cual-lcc-ux%2Crca-service-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_0) · [欧洲交互设计](https://zhumelo.com/checklist?programs=polimi-digital-interaction%2Ctu-delft-dfi%2Caalto-collaborative-industrial&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_1) · [美国 HCI](https://zhumelo.com/checklist?programs=cmu-mhci%2Cuw-mhcid%2Cgatech-mshci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_2) · [游戏设计与技术美术](https://zhumelo.com/checklist?programs=nyu-game-design-mfa%2Cutah-eae-ta%2Ccmu-etc&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_3)
+常用组合 · [伦艺 LCC 用户体验、游戏与动画](https://zhumelo.com/checklist?programs=ual-lcc-ux%2Cual-lcc-games-design%2Cual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_0) · [港英交互联申](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cual-lcc-ux%2Crca-service-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_1) · [欧洲交互设计](https://zhumelo.com/checklist?programs=polimi-digital-interaction%2Ctu-delft-dfi%2Caalto-collaborative-industrial&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_2) · [美国 HCI](https://zhumelo.com/checklist?programs=cmu-mhci%2Cuw-mhcid%2Cgatech-mshci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_3) · [游戏设计与技术美术](https://zhumelo.com/checklist?programs=nyu-game-design-mfa%2Cutah-eae-ta%2Ccmu-etc&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_4)
 
 ## English Overview & Quick Navigation
 
@@ -84,7 +91,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 | 卡耐基梅隆大学 (美国) | [人机交互硕士 (MHCI)](https://zhumelo.com/programs/cmu-mhci) | MHCI (1年 · 3学期) | 约 62,000 美元（总学费 ≈ 45万人民币） | 5/5 | 作品样例可选，未规定必须提交几件 |
 | 英国皇家艺术学院 (英国) | [服务设计硕士](https://zhumelo.com/programs/rca-service-design) | MA (1年 · 45周) | 约 36,950 英镑/年（≈34万人民币） | 5/5 | 3-5 个核心项目（至少 1 个具备完整系统/服务蓝图思维） |
 | 英国皇家艺术学院 (英国) | [信息体验设计硕士 (IED)](https://zhumelo.com/programs/rca-ied) | MA (1年) | 约 36,950 英镑/年（≈34万人民币） | 5/5 | 4-5 个实验性/跨媒介体验项目 |
-| 伦敦艺术大学 (英国) | [用户体验设计硕士 (LCC)](https://zhumelo.com/programs/ual-lcc-ux) | MA (1年 · 15个月) | 约 29,990 英镑/总学费（≈28万人民币） | 4/5 | 3-4 个用户体验与交互项目（约 20-30 页） |
+| 伦敦艺术大学 (英国) | [用户体验设计硕士 (LCC)](https://zhumelo.com/programs/ual-lcc-ux) | MA (12个月) | 2027/28 国际生学费 31,510 英镑（按 9.3 粗估约 29.3 万人民币） | 4/5 | 最多 5 个项目，含视频任务总共最多 20 页 |
 | 帕森斯设计学院 (美国) | [设计与科技硕士 (MFA DT)](https://zhumelo.com/programs/parsons-mfa-dt) | MFA (2年 · STEM) | 约 56,500 美元/年（≈41万人民币） | 5/5 | 15-25 件媒体项（约 4-5 个完整交互/科技艺术项目） |
 | 纽约视觉艺术学院 (美国) | [交互设计硕士 (MFA IxD)](https://zhumelo.com/programs/sva-mfa-ixd) | MFA (2年 · STEM) | 约 55,200 美元/年（≈40万人民币） | 4/5 | 3-5 个高质量产品与交互设计案例 |
 | 代尔夫特理工大学 (荷兰) | [交互设计理学硕士 (DfI)](https://zhumelo.com/programs/tu-delft-dfi) | MSc (2年) | 约 21,500 欧元/年（≈17万人民币） | 3/5 | 3-5 个系统化工业/交互设计项目 |
@@ -119,7 +126,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 | 卡耐基梅隆大学 (美国) | [娱乐技术硕士 (MET · 跨界游戏与交互)](https://zhumelo.com/programs/cmu-etc) | MET (2年 · STEM) | 约 62,000 美元/年（≈45万人民币） | 5/5 | 3-5 个体现“技术×艺术”协作的游戏/VR/AR/TA/互动装置项目 |
 | 罗彻斯特理工学院 (美国) | [游戏设计与开发理学硕士 (MS)](https://zhumelo.com/programs/rit-game-design-ms) | MS (2年 · STEM) | 约 56,000 美元/年（≈40万人民币，常发 20%-40% 奖学金） | 4/5 | 2-4 个 Unity/Unreal 游戏开发、图形编程或关卡设计项目 |
 | 伦敦大学金史密斯学院 (英国) | [计算艺术硕士 (MA/MFA Computational Arts)](https://zhumelo.com/programs/goldsmiths-computational-arts) | MA (1年) / MFA (2年) | 约 27,000 英镑/年（≈25万人民币） | 5/5 | 3-5 个创意编程/Shader/生成艺术/交互装置/实验游戏项目 |
-| 伦敦艺术大学 (英国) | [游戏设计硕士 (MA Games Design · LCC)](https://zhumelo.com/programs/ual-lcc-games-design) | MA (15个月) | 约 29,990 英镑/总学费（≈28万人民币） | 4/5 | 3-4 个游戏设计/美术/原型项目 |
+| 伦敦艺术大学 (英国) | [游戏设计硕士 (MA Games Design · LCC)](https://zhumelo.com/programs/ual-lcc-games-design) | MA (12个月) | 2027/28 国际生学费 31,510 英镑（按 9.3 粗估约 29.3 万人民币） | 4/5 | 至少 5 个项目，含视频任务总共最多 10 页 |
 | 南洋理工大学 (新加坡) | [博物馆研究/数字媒体与游戏艺术方向](https://zhumelo.com/programs/ntu-adm-game-media) | BFA (4年) / MA Research (2年) | 约 36,000-42,000 新币/年（≈19-23万人民币） | 3/5 | 3-5 个动画、游戏原型、交互媒体或视觉研究作品 |
 | 东京艺术大学 (日本) | [游戏与交互艺术修士（映像研究科）](https://zhumelo.com/programs/tokyo-geidai-game-interactive) | 修士 (2年 · 2026新设) | 约 642,960 日元/年（≈3.1万人民币，极高性价比） | 4/5 | 2-4 个深度原创游戏/交互媒体作品 + 日语研究计划书 |
 | 艺术中心设计学院 (美国) | [游戏设计与概念艺术 (BFA/MS)](https://zhumelo.com/programs/artcenter-game-design) | BFA (4年) / 相关硕士 | 约 52,500 美元/年（≈38万人民币） | 3/5 | 3-5 个高完成度世界观概念设计或游戏交互原型 |
@@ -166,7 +173,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 英国国家电影电视学院 (英国) | [电影制作 / 数字特效硕士 (MA Directing / Digital Effects)](https://zhumelo.com/programs/nfts-vfx-directing) | MA (2年) | 约 32,000 英镑/年（≈30万人民币） | 4/5 | 1-2 部原创短片或 2-3 分钟 VFX Showreel（附分层 Breakdown） |
 | 南加州大学 (美国) | [动画与数字艺术硕士 (MFA Animation & Digital Arts)](https://zhumelo.com/programs/usc-animation-digital-arts) | MFA (3年) | 约 65,000 美元/年（≈47万人民币） | 4/5 | 总计不超过 10 分钟的动画短片/视觉样本 + 故事板/静态画作 |
-| 伦敦艺术大学 (英国) | [动画硕士 (MA Animation · LCC)](https://zhumelo.com/programs/ual-lcc-animation) | MA (15个月) | 约 29,990 英镑/总学费（≈28万人民币） | 4/5 | 2-3 分钟动画 Showreel + 15-20 页分镜、角色与实验过程稿 |
+| 伦敦艺术大学 (英国) | [动画硕士 (MA Animation · LCC)](https://zhumelo.com/programs/ual-lcc-animation) | MA (12个月) | 2027/28 国际生学费 31,510 英镑（按 9.3 粗估约 29.3 万人民币） | 4/5 | 只收 2 件独立完成的作品，含 1 部完整动画和 1 件探索性作品 |
 | 加州艺术学院（瓦伦西亚） (美国) | [实验与角色动画硕士 (MFA Experimental Animation)](https://zhumelo.com/programs/calarts-character-animation) | MFA (2–3年) | 约 57,500 美元/年（≈42万人民币/年） | 3/5 | 2–3 部独立动画短片（总长 3–8 分钟）+ 观察速写本 |
 | 德国包豪斯魏玛大学 (德国) | [媒体艺术与设计硕士 (MFA 全英文 · 免学费)](https://zhumelo.com/programs/bauhaus-weimar-media-art) | MFA (2年 · 公立免学费) | 免学费（学期注册费约 3,500 人民币/年） | 3/5 | 3–5 个实验影像、声音、交互装置或新媒体项目 + 项目计划书 |
 | 英国皇家艺术学院 (英国) | [人工智能与数字艺术硕士（AiDA · 2027 首届）](https://zhumelo.com/programs/rca-aida) | MA (1年) / MFA (2年) | 约 43,000 英镑/年（≈40万人民币/年，2027 首届参考） | 5/5 | 4–5 个数字艺术、创意编程、装置或批判性 AI 实践项目 |
@@ -227,8 +234,9 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
 - [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
-## 深度攻略（26 篇）
+## 深度攻略（27 篇）
 - [2027 交互设计联申，港理工、米兰理工和 CMU 作品集怎么共用？](https://zhumelo.com/guides/polyu-polimi-cmu-hci-portfolio-2027)
+- [伦艺 LCC 作品集怎么交？2027 用户体验、游戏设计与动画硕士对照](https://zhumelo.com/guides/ual-lcc-portfolio-2027)
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
 - [作品集辅导 3 万到 15 万差在哪？DIY / 独立导师 / 机构对比与合同 6 条防坑清单](https://zhumelo.com/guides/diy-vs-portfolio-agency-pricing-contract-guide)
 - [双非均分 78 + 零基础跨专业能申哪些海外名校？卡 GPA 与只看作品集院校清单](https://zhumelo.com/guides/low-gpa-non-985-art-study-abroad-truth)
@@ -257,7 +265,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 
 ## Data Methodology & Citation (English)
 
-This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The four checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
+This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The 7 checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
 
 - **历史资料** · [交互设计硕士（历史资料，2027 秋不招生）](https://zhumelo.com/programs/cca-interaction-design) · [学校公告](https://www.cca.edu/)
 

@@ -1,6 +1,6 @@
 # 作品集提交前核对单 · Portfolio submission checklist
 
-覆盖港理工 ISD、米兰理工 Digital and Interaction Design、CMU MHCI 与 NYU Game Design MFA。核对日期为 2026-12-22。本表只列出部分易漏项，递交前请确认自己入学季和学位类别对应的完整要求。
+覆盖港理工 ISD、米兰理工 Digital and Interaction Design、CMU MHCI、NYU Game Design MFA、伦艺 LCC 用户体验、游戏设计与动画硕士。核对日期为 2026-12-22。本表只列出部分易漏项，递交前请确认自己入学季和学位类别对应的完整要求。
 
 [在浏览器中勾选、保存或打印三所交互设计项目的清单](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cpolimi-digital-interaction%2Ccmu-mhci&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=hci_bundle) · [查看课程作业拆分实例](https://zhumelo.com/guides/polyu-polimi-cmu-hci-portfolio-2027?utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=hci_case)
 
@@ -65,3 +65,42 @@
 - [Tisch 研究生要求，查看 Game Design 栏](https://tisch.nyu.edu/admissions/graduate-admissions)
 
 [打开该项目的清单](https://zhumelo.com/checklist?programs=nyu-game-design-mfa&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=nyu-game-design-mfa)
+
+## UAL · MA User Experience Design (London College of Communication)
+
+最多 20 页、5 个项目，第一页是 2–3 分钟英语出镜视频，计入总页数。2027 秋二轮网申截至 2 月 17 日，视频和作品集最晚 3 月 3 日交，两次均为英国时间 13:00。
+
+- [ ] 先留一页放视频，余下最多 19 页展示最多 5 个项目。团队作品请写清个人贡献。
+- [ ] 准备简历、最多 500 词的个人陈述和 300–500 词的研究计划。非设计背景需展示相关研究及其影响。
+- [ ] 用英语面对镜头讲一个作品如何改变你对 UX 的认识，为什么因此想读这个专业。检查时长为 2–3 分钟。
+- [ ] 检查雅思 6.5、各项 6.0 或同等成绩。二轮先在 2027 年 2 月 17 日网申，材料最晚 3 月 3 日交到 PebblePad，均为北京时间 21:00。个人截止时间可能更早，按邀请执行。
+
+- [UAL LCC 用户体验设计招生与视频任务](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-user-experience-design-lcc)
+
+[打开该项目的清单](https://zhumelo.com/checklist?programs=ual-lcc-ux&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=ual-lcc-ux)
+
+## UAL · MA Animation (London College of Communication)
+
+不能。MA Animation 只收两件独立完成的作品，直接上传 PebblePad。第一件须为完整动画，第二件要体现想继续探索的方向。2027 秋二轮网申 2 月 17 日截止，作品最晚 3 月 3 日交，英国时间 13:00。
+
+- [ ] 只保留两件本人独立完成的作品。第一件选最有代表性的完整动画，排除团队项目。
+- [ ] 第二件选自己想延伸的技术、主题或媒介，可用短动画测试、片段或其他媒介作品。
+- [ ] 分别给两件作品命名。视频可用 MP4、MOV 等规定格式，图片用 JPEG 或 PNG。文件直接上传，不附外链或额外文件。
+- [ ] 准备约 500 词的个人陈述和简历。二轮 2027 年 2 月 17 日网申，作品最晚 3 月 3 日交，均为北京时间 21:00。个人截止时间可能更早，按初审通知执行。
+
+- [UAL LCC 动画硕士文件与作品要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-animation-lcc)
+
+[打开该项目的清单](https://zhumelo.com/checklist?programs=ual-lcc-animation&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=ual-lcc-animation)
+
+## UAL · MA Games Design (London College of Communication)
+
+至少 5 个项目。视频任务放在第一页，全部内容最多 10 页。建议附可玩内容，展示设计、交互或编程能力。2027 秋二轮网申 2 月 17 日截止，视频和作品集最晚 3 月 3 日交，均为英国时间 13:00。
+
+- [ ] 先留一页放 2–3 分钟英文出镜视频，余下最多 9 页展示至少 5 个项目。视频讲一个项目的挑战、对游戏设计的新认识和申请动机。
+- [ ] 检查是否展示了游戏设计思考和互动体验。可以用玩法草图、游戏演示或桌游等材料，避免只有角色原画。
+- [ ] 核对编程基础，包括循环与条件判断。准备 400–800 词研究计划，说明拟研究的问题、方法和目标。
+- [ ] 第一步准备简历和最多 500 词的个人陈述。二轮须于 2027 年 2 月 17 日网申，视频和作品最晚 3 月 3 日交，均为北京时间 21:00。个人截止时间可能更早，按邀请执行。
+
+- [UAL LCC 游戏设计项目数量、视频和评审要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc)
+
+[打开该项目的清单](https://zhumelo.com/checklist?programs=ual-lcc-games-design&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=ual-lcc-games-design)
