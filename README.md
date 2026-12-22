@@ -12,6 +12,8 @@
 
 [伦艺 LCC 三专业页数与件数自查](https://zhumelo.com/guides/ual-lcc-portfolio-2027?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=lcc_guide) · [直接核对 UX、游戏与动画材料](https://zhumelo.com/checklist?programs=ual-lcc-ux%2Cual-lcc-games-design%2Cual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=lcc_tool)
 
+[配乐三段视频有多长？核对 USC 和 RCM 时长](https://zhumelo.com/guides/music-production-film-scoring-portfolio-guide?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=scoring) · [USC、RCM 与 NFTS 材料清单](https://zhumelo.com/checklist?programs=usc-screen-scoring%2Crcm-composition-screen%2Cnfts-composing-film-tv&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=music_tool)
+
 | 项目 | 核对提示 | 原文 |
 | --- | --- | --- |
 | [PolyU · 智能系统设计硕士 (MDes ISD · 交互方向)](https://zhumelo.com/checklist?programs=polyu-mdes-interaction&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=polyu-mdes-interaction) | 要。2027 年 9 月入学主轮截至 2 月 25 日。完成 eAdmission 约一周后才能进入作品集提交系统。请留出开通时间，并按系统通知确认上传期限。 | [理大 73035 招生简章、学费及分支要求](https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep) |
@@ -21,10 +23,13 @@
 | [UAL · 用户体验设计硕士 (LCC)](https://zhumelo.com/checklist?programs=ual-lcc-ux&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-ux) | 最多 20 页、5 个项目，第一页是 2–3 分钟英语出镜视频，计入总页数。2027 秋二轮网申截至 2 月 17 日，视频和作品集最晚 3 月 3 日交，两次均为英国时间 13:00。 | [UAL LCC 用户体验设计招生与视频任务](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-user-experience-design-lcc) |
 | [UAL · 动画硕士 (MA Animation · LCC)](https://zhumelo.com/checklist?programs=ual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-animation) | 不能。MA Animation 只收两件独立完成的作品，直接上传 PebblePad。第一件须为完整动画，第二件要体现想继续探索的方向。2027 秋二轮网申 2 月 17 日截止，作品最晚 3 月 3 日交，英国时间 13:00。 | [UAL LCC 动画硕士文件与作品要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-animation-lcc) |
 | [UAL · 游戏设计硕士 (MA Games Design · LCC)](https://zhumelo.com/checklist?programs=ual-lcc-games-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-games-design) | 至少 5 个项目。视频任务放在第一页，全部内容最多 10 页。建议附可玩内容，展示设计、交互或编程能力。2027 秋二轮网申 2 月 17 日截止，视频和作品集最晚 3 月 3 日交，均为英国时间 13:00。 | [UAL LCC 游戏设计项目数量、视频和评审要求](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-games-design-lcc) |
+| [USC · 影视与游戏配乐硕士 (MM Screen Scoring)](https://zhumelo.com/checklist?programs=usc-screen-scoring&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=usc-screen-scoring) | 三段必交视频合计 5–9 分钟，分别来自三个不同的影视或游戏项目。每段配一份本人制作的完整总谱 PDF。可另交一首带谱的纯音频，不能用它补足三段视频的最低时长。 | [USC Thornton 配乐硕士视频与乐谱](https://music.usc.edu/admission/appreqs/screen-scoring-graduate/) · [USC Thornton 英语成绩要求](https://music.usc.edu/admission/testscore/) · [USC Screen Scoring 2026/27 学费表 PDF](https://music.usc.edu/wp-content/uploads/2026/04/FCostsSCOR2026.pdf) |
+| [RCM · 影视配乐硕士 (MComp Composition for Screen)](https://zhumelo.com/checklist?programs=rcm-composition-screen&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=rcm-composition-screen) | 至少两件有对比的作品，总长 5–10 分钟。学校要求至少三分之二的材料与画面同步。按时长做初筛时，9 分钟作品集应预留至少 6 分钟同步画面。 | [RCM 作品要求，查看 Composition for Screen](https://www.rcm.ac.uk/composition/auditionrequirements/) · [RCM MComp 学制、语言与申请节点](https://www.rcm.ac.uk/courses/postgraduate/mcomp/) · [RCM 2027/28 费用清单 PDF](https://www.rcm.ac.uk/media/Tuition%20Fees%20and%20Other%20Charges%202027-28.pdf) |
+| [NFTS · 电影与电视配乐硕士 (MFA Composing)](https://zhumelo.com/checklist?programs=nfts-composing-film-tv&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=nfts-composing-film-tv) | 学校公布的 2027 入学要求中，申请人须从网申系统取得两个指定片段，分别配乐，提交可下载的 Vimeo 链接。另交一份指挥总谱 PDF。该季申请已关闭，下一季时间及任务请等新简章。 | [NFTS 配乐 MFA 招生状态、学费与命题](https://nfts.co.uk/composing-film-and-television) · [NFTS 国际学生英语要求](https://nfts.co.uk/students-abroad#English) |
 
 上表核对日期为 2026-12-22。工具可匿名使用，支持在浏览器保存进度文件、打印或分享选校组合。要讨论自己的时间、预算或作品，可以在清单末尾自愿 [提交文字咨询](https://zhumelo.com/checklist?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=inquiry#inquiry)。
 
-常用组合 · [伦艺 LCC 用户体验、游戏与动画](https://zhumelo.com/checklist?programs=ual-lcc-ux%2Cual-lcc-games-design%2Cual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_0) · [港英交互联申](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cual-lcc-ux%2Crca-service-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_1) · [欧洲交互设计](https://zhumelo.com/checklist?programs=polimi-digital-interaction%2Ctu-delft-dfi%2Caalto-collaborative-industrial&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_2) · [美国 HCI](https://zhumelo.com/checklist?programs=cmu-mhci%2Cuw-mhcid%2Cgatech-mshci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_3) · [游戏设计与技术美术](https://zhumelo.com/checklist?programs=nyu-game-design-mfa%2Cutah-eae-ta%2Ccmu-etc&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_4)
+常用组合 · [伦艺 LCC 用户体验、游戏与动画](https://zhumelo.com/checklist?programs=ual-lcc-ux%2Cual-lcc-games-design%2Cual-lcc-animation&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_0) · [港英交互联申](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cual-lcc-ux%2Crca-service-design&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_1) · [欧洲交互设计](https://zhumelo.com/checklist?programs=polimi-digital-interaction%2Ctu-delft-dfi%2Caalto-collaborative-industrial&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_2) · [美国 HCI](https://zhumelo.com/checklist?programs=cmu-mhci%2Cuw-mhcid%2Cgatech-mshci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_3) · [影视配乐 USC、RCM 与 NFTS](https://zhumelo.com/checklist?programs=usc-screen-scoring%2Crcm-composition-screen%2Cnfts-composing-film-tv&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_4) · [游戏设计与技术美术](https://zhumelo.com/checklist?programs=nyu-game-design-mfa%2Cutah-eae-ta%2Ccmu-etc&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=group_5)
 
 ## English Overview & Quick Navigation
 
@@ -139,9 +144,9 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 | 院校 | 项目 | 学制 | 年学费估算 | 跨专业友好度 | 作品集核心规格 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 伯克利音乐学院 (美国) | [音乐制作与工程 / 电子音乐制作](https://zhumelo.com/programs/berklee-music-production) | BM (4年) / MM 瓦伦西亚 (1年) | 约 51,000 美元/年（≈37万人民币） | 4/5 | 3-5 首风格完整、亲自编曲混音的原创/制作成品（硕士）+ 现场试听面试 |
-| 南加州大学 (美国) | [影视与游戏配乐硕士 (MM Screen Scoring)](https://zhumelo.com/programs/usc-screen-scoring) | MM (1年 · 全美Top 1) | 约 66,000 美元（总学费 ≈ 48万人民币） | 3/5 | 3-4 段配乐视频（涵盖真实画面抓点）+ 总谱 PDF |
-| 英国皇家音乐学院 (英国) | [影视配乐硕士 (MComp Composition for Screen)](https://zhumelo.com/programs/rcm-composition-screen) | MComp (2年) | 约 31,000 英镑/年（≈29万人民币） | 2/5 | 3 份以上原创作品（含至少 2 段带画面影视配乐 + 总谱） |
-| 英国国家电影电视学院 (英国) | [电影与电视配乐硕士 (MA Composing)](https://zhumelo.com/programs/nfts-composing-film-tv) | MA (2年 · 行业顶级) | 约 32,000 英镑/年（≈30万人民币） | 4/5 | 3-4 段为真实影像片段配乐的原创视频（总长 ≤15 分钟） |
+| 南加州大学 (美国) | [影视与游戏配乐硕士 (MM Screen Scoring)](https://zhumelo.com/programs/usc-screen-scoring) | MM (1年) | 2026/27 学费参考 75,384 美元（按 7.2 粗估约 54.3 万元），另计保险与杂费 | 3/5 | 3 段原创配乐视频，来自 3 个不同项目，总长 5–9 分钟，各附总谱 |
+| 英国皇家音乐学院 (英国) | [影视配乐硕士 (MComp Composition for Screen)](https://zhumelo.com/programs/rcm-composition-screen) | MComp (2年) | 2027/28 国际生全日制 34,100 英镑/年（按 9.3 粗估约 31.7 万元），后续学年可能调整 | 2/5 | 至少 2 件有对比的作品，总长 5–10 分钟，至少三分之二的材料须与画面同步 |
+| 英国国家电影电视学院 (英国) | [电影与电视配乐硕士 (MFA Composing)](https://zhumelo.com/programs/nfts-composing-film-tv) | MFA (2年) | 2027 年 1 月入学国际生 27,600 英镑/年（按 9.3 粗估约 25.7 万元），下一季另查 | 4/5 | 学校提供的 2 段影片分别配乐，另交 1 份指挥总谱 PDF |
 | 威斯敏斯特大学 (英国) | [音频制作硕士 (MA Audio Production)](https://zhumelo.com/programs/westminster-audio-production) | MA (1年) | 约 18,500 英镑/年（≈17万人民币，英国高性价比） | 5/5 | 2-3 首音频制作/混音/声音设计作品（总长 5-10 分钟） |
 | 伦敦大学金史密斯学院 (英国) | [音乐计算与声音交互硕士 (MSc)](https://zhumelo.com/programs/goldsmiths-music-computing) | MSc (1年) | 约 24,500 英镑/年（≈23万人民币） | 5/5 | 2-3 个音频编程/AI 音乐/声音认知研究或交互声音作品 |
 | 纽约大学 (美国) | [音乐治疗硕士 (MA Music Therapy · Steinhardt)](https://zhumelo.com/programs/nyu-music-therapy) | MA (2年 · 可考美国 MT-BC 执照) | 约 46,000 美元/年（≈33万人民币） | 4/5 | 声乐、钢琴、吉他功能性演奏与即兴伴奏试听视频 + 临床/心理动机文书 |
@@ -252,12 +257,12 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [作品集里能用 Midjourney / AI 工具吗？2027/2028 皇艺 RCA / 伦艺 UAL 红绿灯规则与 AI Disclosure 声明模板](https://zhumelo.com/guides/ai-tools-in-art-portfolio-policy-2027)
 - [英国 PSW 2027 年 1 月起正式缩水至 18 个月：艺术生留英、Freelance 与选校如何重算账？](https://zhumelo.com/guides/uk-psw-18-months-2027-art-study-abroad-impact)
 - [AI 时代 HCI / UX 作品集怎么升级？为什么 Persona + Wireframe 失灵，AI Agent 交互项目怎么做](https://zhumelo.com/guides/ai-agent-hci-ux-portfolio-upgrade-2027)
-- [2027 影视配乐与游戏音频作品集怎么赢？Wwise / FMOD 互动实机录屏 + Suno / Udio AI 红线拆解](https://zhumelo.com/guides/film-scoring-game-audio-demo-reel-guide)
+- [2027 影视配乐与游戏音频作品集｜Wwise、FMOD 实机录屏与创作说明](https://zhumelo.com/guides/film-scoring-game-audio-demo-reel-guide)
 - [皇艺 RCA 2027 首开联合本科学位值不值得申？真假 RCA 含金量、诺里奇授课模式与本科选校账](https://zhumelo.com/guides/rca-norwich-2027-joint-undergraduate-degree-truth)
 - [双非/计算机转交互设计 (HCI/UX) 留学选校与作品集全攻略（2027/2028）](https://zhumelo.com/guides/cs-to-hci-interaction-design-guide)
 - [技术美术 (TA) 与游戏设计研究生留学：院校对比与 Shader/管线作品集要求](https://zhumelo.com/guides/technical-art-game-design-master-guide)
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
-- [音乐制作与影视配乐留学：伯克利 / USC / RCM / NFTS 作品集与音频工程规范](https://zhumelo.com/guides/music-production-film-scoring-portfolio-guide)
+- [影视配乐作品集时长计算器｜USC、RCM 与 NFTS 提交要求](https://zhumelo.com/guides/music-production-film-scoring-portfolio-guide)
 - [心理学/非科班跨申音乐治疗硕士指南：美、英、澳执业认证院校全对比](https://zhumelo.com/guides/music-therapy-cross-major-guide)
 - [欧洲高性价比交互与设计硕士全盘点：米兰理工、TU Delft、阿尔托、于默奥对比](https://zhumelo.com/guides/europe-high-roi-design-masters-guide)
 - [2027 美国 Parsons / RISD / Pratt / CMU 作品集规范、STEM 认证与奖学金策略](https://zhumelo.com/guides/us-top-art-schools-2027-portfolio-specs)
@@ -265,7 +270,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 
 ## Data Methodology & Citation (English)
 
-This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The 7 checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
+This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The 10 checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
 
 - **历史资料** · [交互设计硕士（历史资料，2027 秋不招生）](https://zhumelo.com/programs/cca-interaction-design) · [学校公告](https://www.cca.edu/)
 
