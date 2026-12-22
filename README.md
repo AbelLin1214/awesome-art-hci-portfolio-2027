@@ -6,6 +6,8 @@
 
 [按方向下载选校表](https://zhumelo.com/schools?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=download_by_track#dataset) · [查列名和示例代码](./data/README.md)
 
+[2027 秋五校申请与作品材料日历（含北京时间与 .ics）](https://zhumelo.com/ddl?checked=1&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=design_dates) · 阿尔托、CMU、米理、伦艺 LCC、港理工
+
 ## 先查容易漏掉的材料
 
 [一份课程作业如何拆给港理工、米理和 CMU](https://zhumelo.com/guides/polyu-polimi-cmu-hci-portfolio-2027?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=joint_guide) · [直接勾选这三校的材料](https://zhumelo.com/checklist?programs=polyu-mdes-interaction%2Cpolimi-digital-interaction%2Ccmu-mhci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=joint_tool)
