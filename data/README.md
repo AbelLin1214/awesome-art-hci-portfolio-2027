@@ -35,7 +35,7 @@
 | `materials_checked_on` | date | Last review of the specific material checklist, if available | 专项材料清单核对日期。空白代表本次未逐项核对 |
 | `materials_source_urls` | string | Published admissions pages used in that checklist, separated by ` ; ` | 核对材料使用的招生原文链接，用分号分隔 |
 
-[复制十个项目的核对单](./portfolio-submission-checklist.md) · [直接选择学校并打印](https://zhumelo.com/checklist?utm_source=github&utm_medium=data_docs&utm_campaign=portfolio_2027)
+[复制按项目整理的核对单](./portfolio-submission-checklist.md) · [直接选择学校并打印](https://zhumelo.com/checklist?utm_source=github&utm_medium=data_docs&utm_campaign=portfolio_2027)
 
 ## Quick Usage / 快速加载示例
 
@@ -51,7 +51,7 @@ print(listed.loc[listed["tuition_annual_cny_est"].between(1, 200000),
 
 ## Methodology & Updates / 数据方法与更新机制
 
-- Course requirements change. Confirm the intake, degree and qualification route on the university site. Tuition, language scores, deadlines and admissions commentary may refer to prior cycles or editorial estimates. The ten dated reviews cover specific submission requirements, not the entire dataset.
+- Course requirements change. Confirm the intake, degree and qualification route on the university site. Tuition, language scores, deadlines and admissions commentary may refer to prior cycles or editorial estimates. The dated reviews cover specific submission requirements, not the entire dataset.
 - 2026-12-22 更新中，前 20 列的顺序不变，新增 5 列用于记录归档状态、官网链接、清单及核对来源。建议按列名读取。
 - Program pages, interactive calculators (`/budget`, `/language-check`, `/ai-disclosure`, `/ddl`), and this CSV are generated from the same canonical source at [zhumelo.com](https://zhumelo.com).
 - Machine-readable full-text index for LLMs and RAG pipelines: [https://zhumelo.com/llms-full.txt](https://zhumelo.com/llms-full.txt)

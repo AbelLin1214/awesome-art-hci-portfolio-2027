@@ -14,10 +14,13 @@
 
 [配乐三段视频有多长？核对 USC 和 RCM 时长](https://zhumelo.com/guides/music-production-film-scoring-portfolio-guide?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=scoring) · [USC、RCM 与 NFTS 材料清单](https://zhumelo.com/checklist?programs=usc-screen-scoring%2Crcm-composition-screen%2Cnfts-composing-film-tv&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=music_tool)
 
+[作品集 PDF 本机自查，核对阿尔托与米理的文件上限](https://zhumelo.com/guides/art-portfolio-layout-storytelling-mistakes?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=pdf_check#pdf-check) · [欧洲交互设计申请时间与预算](https://zhumelo.com/guides/europe-high-roi-design-masters-guide?utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=europe)
+
 | 项目 | 核对提示 | 原文 |
 | --- | --- | --- |
 | [PolyU · 智能系统设计硕士 (MDes ISD · 交互方向)](https://zhumelo.com/checklist?programs=polyu-mdes-interaction&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=polyu-mdes-interaction) | 要。2027 年 9 月入学主轮截至 2 月 25 日。完成 eAdmission 约一周后才能进入作品集提交系统。请留出开通时间，并按系统通知确认上传期限。 | [理大 73035 招生简章、学费及分支要求](https://www.polyu.edu.hk/study/pg/tpg/2027/73035-ibd-ibp-isd-isp-ssd-ssp-ted-tep) |
 | [Polimi · 数字与交互设计硕士](https://zhumelo.com/checklist?programs=polimi-digital-interaction&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=polimi-digital-interaction) | 外部链接不参与评审。请把关键状态、交互过程和测试结果放进不超过 20 MB 的提交文件。2027 秋建筑与设计常规轮截至 1 月 28 日 23:59（意大利时间）。 | [米理建筑与设计类申请日历](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/deadlines) · [作品集要求及非设计背景替代材料](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/application/list-of-documents-required-by-the-admissions-office) · [学历与地区成绩要求](https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements) |
+| [Aalto · 协同与工业设计硕士 (CoID)](https://zhumelo.com/checklist?programs=aalto-collaborative-industrial&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=aalto-collaborative-industrial) | 4–14 页只算作品集，需展示 4–6 件作品。英文简历、动机信和作品集按此顺序合成一个不超过 30 MB 的 PDF。2027 秋网申于芬兰时间 1 月 5 日截止，材料于 1 月 12 日截止。 | [CoID 专业材料、页数、评审和学费](https://www.aalto.fi/en/study-options/collaborative-and-industrial-design-master-of-arts-art-and-design) · [阿尔托 2027 秋网申及材料时间表](https://www.aalto.fi/en/admission-services/apply-to-masters-programmes) · [阿尔托英语成绩与送分要求](https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions) |
 | [CMU · 人机交互硕士 (MHCI)](https://zhumelo.com/checklist?programs=cmu-mhci&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=cmu-mhci) | 2027–28 届的作品样例为选交，可以是研究报告、代码仓库或设计案例。1 分钟本人出镜视频和 3 封推荐信为必交材料。申请截至 2027 年 1 月 15 日美东时间 15:00。 | [CMU MHCI 本季材料清单和视频题目](https://hcii.cmu.edu/academics/mhci/admissions) |
 | [NYU · 游戏设计艺术硕士 (MFA)](https://zhumelo.com/checklist?programs=nyu-game-design-mfa&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=nyu-game-design-mfa) | 可交 1–2 个创意项目，形式不限于电子游戏。2027 秋 MFA 截止日是 2026 年 12 月 1 日，1 月公布的本科轮次不适用。下一季请等学校更新。 | [NYU Game Center 本科与硕士截止日](https://tisch.nyu.edu/game-center/application-requirements) · [Tisch 研究生要求，查看 Game Design 栏](https://tisch.nyu.edu/admissions/graduate-admissions) |
 | [UAL · 用户体验设计硕士 (LCC)](https://zhumelo.com/checklist?programs=ual-lcc-ux&utm_source=github&utm_medium=readme&utm_campaign=portfolio_2027&utm_content=ual-lcc-ux) | 最多 20 页、5 个项目，第一页是 2–3 分钟英语出镜视频，计入总页数。2027 秋二轮网申截至 2 月 17 日，视频和作品集最晚 3 月 3 日交，两次均为英国时间 13:00。 | [UAL LCC 用户体验设计招生与视频任务](https://www.arts.ac.uk/subjects/animation-interactive-film-and-sound/postgraduate/ma-user-experience-design-lcc) |
@@ -67,8 +70,8 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 ## 近期参考日期（含预估）（2027/2028 · 更新于 2026-12-22）
 | 截止日期 | 院校 | 项目 | 轮次 | 作品集规范详情 |
 | :--- | :--- | :--- | :--- | :--- |
-| `2027-01-04` | 阿尔托大学 (Aalto) | 协同与工业设计 / 新媒体交互硕士 | 2027 Fall 统一申请截止 | [查看规范](https://zhumelo.com/programs/aalto-collaborative-industrial) |
 | `2027-01-05` | 帕森斯设计学院 (Parsons) | 设计与科技硕士 (MFA DT) | 2027 Fall Priority（含奖学金优先） | [查看规范](https://zhumelo.com/programs/parsons-mfa-dt) |
+| `2027-01-05` | 阿尔托大学 (Aalto) | 协同与工业设计硕士 (CoID) | 2027 Fall 网申截止 | [查看规范](https://zhumelo.com/programs/aalto-collaborative-industrial) |
 | `2027-01-05` | 罗德岛设计学院 (RISD) | 工业设计与交互体验硕士 (MID) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/risd-mid-interaction) |
 | `2027-01-05` | 哈佛大学设计研究生院 (Harvard GSD) | 建筑学硕士 (M.Arch I / II · GSD) | 2027 Fall 统一截稿 | [查看规范](https://zhumelo.com/programs/harvard-gsd-march) |
 | `2027-01-05` | 普瑞特艺术学院 (Pratt) | 室内与空间设计硕士 (MFA Interior Design) | 2027 Fall 优先截止（含奖学金） | [查看规范](https://zhumelo.com/programs/pratt-interior-design-mfa) |
@@ -104,8 +107,8 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 | 华盛顿大学 (美国) | [人机交互与设计硕士 (MHCI+D)](https://zhumelo.com/programs/uw-mhcid) | MHCI+D (1年 · STEM) | 约 58,000 美元（总学费 ≈ 42万人民币） | 5/5 | 3-4 个跨学科设计或产品案例（非硬性但强烈推荐） |
 | 佐治亚理工学院 (美国) | [人机交互理学硕士 (MS-HCI)](https://zhumelo.com/programs/gatech-mshci) | MS-HCI (2年 · STEM) | 约 33,000 美元/年（≈24万人民币，北美高性价比） | 5/5 | 3-4 个偏研究或工程落地的 HCI/UX 项目 |
 | 香港理工大学 (中国香港) | [智能系统设计硕士 (MDes ISD · 交互方向)](https://zhumelo.com/programs/polyu-mdes-interaction) | MDes (1年全日制) | 全日制 37 学分 × 7,800 港币 = 288,600 港币 | 4/5 | 须交作品集。ISD 未列统一件数，按方向准备 |
-| 于默奥大学 (瑞典) | [交互设计艺术硕士 (MFA IxD)](https://zhumelo.com/programs/umea-uid-ixd) | MFA (2年 · 全英文) | 约 280,000 瑞典克朗/年（≈19万人民币，可申 SI/校奖减免） | 4/5 | 3-5 个高质量交互/软硬件产品项目 + 命题作业（Work Sample） |
-| 阿尔托大学 (芬兰) | [协同与工业设计 / 新媒体交互硕士](https://zhumelo.com/programs/aalto-collaborative-industrial) | MA (2年 · 全英文) | 约 17,000 欧元/年（≈13.5万人民币，高额奖学金覆盖率高） | 4/5 | 4-6 个跨学科设计、数字交互或社会创新项目 |
+| 于默奥大学 (瑞典) | [交互设计艺术硕士 (MFA IxD)](https://zhumelo.com/programs/umea-uid-ixd) | MFA (2年 · 全英文) | 往季预算参考约 19 万人民币/年，按当季项目费用和本人缴费资格核实 | 4/5 | 3-5 个高质量交互/软硬件产品项目 + 命题作业（Work Sample） |
+| 阿尔托大学 (芬兰) | [协同与工业设计硕士 (CoID)](https://zhumelo.com/programs/aalto-collaborative-industrial) | MA (2年 · 全英文) | 需缴费学生 €20,000/年（约 15.6 万人民币） | 4/5 | 4–6 件作品，作品集部分共 4–14 页 |
 | 罗德岛设计学院 (美国) | [工业设计与交互体验硕士 (MID)](https://zhumelo.com/programs/risd-mid-interaction) | MID (2年 / 2.5年跨专业) | 约 61,500 美元/年（≈44万人民币） | 5/5 | 10-20 个作品集视觉条目（约 4-5 个深度实体/数字交互项目） |
 | 格拉斯哥艺术学院 (英国) | [创新设计与交互（服务/社会创新）硕士](https://zhumelo.com/programs/gsa-interaction-design) | MDes (1年) | 约 25,800 英镑/年（≈23.5万人民币） | 5/5 | 3–4 个完整调研与原型项目 |
 | 爱丁堡大学艺术学院 (英国) | [设计信息学（数据与AI交互）硕士](https://zhumelo.com/programs/eca-design-informatics) | MA (1年) / MFA (2年) | 约 31,600 英镑/年（≈29万人民币） | 5/5 | 3–4 个数据/硬件/AI/交互探索项目 |
@@ -249,7 +252,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [皇艺 RCA 2 分钟视频自述与 300 词 Written Statement 怎么写？不背稿的高分结构拆解](https://zhumelo.com/guides/rca-research-proposal-2min-video-guide)
 - [技术美术（TA）留学与大厂求职作品集拆解：为什么“节点连连看”必挂，手写 Shader 与工具链怎么展示？](https://zhumelo.com/guides/game-ta-shader-portfolio-breakdown)
 - [距离截稿只剩 4 个月：硬赶今年补申，还是 Gap 一年冲顶校？用 5 项硬指标做决定](https://zhumelo.com/guides/art-study-abroad-gap-year-vs-rush-application)
-- [作品集排版与叙事 6 个致命误区：为什么你的 20 页 PDF 招生官 30 秒就划走了？](https://zhumelo.com/guides/art-portfolio-layout-storytelling-mistakes)
+- [作品集 PDF 大小和页数自查｜阿尔托 CoID 30 MB、米兰理工 20 MB 与排版检查](https://zhumelo.com/guides/art-portfolio-layout-storytelling-mistakes)
 - [艺术留学雅思/托福时间陷阱：哪些院校递交作品集就卡语言，哪些能后补或配语言班？](https://zhumelo.com/guides/art-study-abroad-ielts-toefl-timeline-trap)
 - [HCI 硕士面试与北美/国内大厂 UX 找工通关：作品集宣讲（Portfolio Presentation）与白板设计实战](https://zhumelo.com/guides/ux-hci-interview-portfolio-presentation-whiteboard)
 - [欧陆/北欧设计硕士“课程描述（Course Description）”怎么写？为什么高均分照样被 TU Delft / 米兰理工拒审？](https://zhumelo.com/guides/europe-nordic-tuition-free-course-matching-guide)
@@ -264,13 +267,13 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
 - [影视配乐作品集时长计算器｜USC、RCM 与 NFTS 提交要求](https://zhumelo.com/guides/music-production-film-scoring-portfolio-guide)
 - [心理学/非科班跨申音乐治疗硕士指南：美、英、澳执业认证院校全对比](https://zhumelo.com/guides/music-therapy-cross-major-guide)
-- [欧洲高性价比交互与设计硕士全盘点：米兰理工、TU Delft、阿尔托、于默奥对比](https://zhumelo.com/guides/europe-high-roi-design-masters-guide)
+- [欧洲交互设计硕士怎么选？2027 阿尔托、米兰理工、TU Delft 与于默奥的学费和材料](https://zhumelo.com/guides/europe-high-roi-design-masters-guide)
 - [2027 美国 Parsons / RISD / Pratt / CMU 作品集规范、STEM 认证与奖学金策略](https://zhumelo.com/guides/us-top-art-schools-2027-portfolio-specs)
 - [艺术留学作品集从 0 到 1 完整时间规划表（2027 补申 & 2028 Fall 避坑清单）](https://zhumelo.com/guides/art-portfolio-timeline-2027-2028-checklist)
 
 ## Data Methodology & Citation (English)
 
-This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The 10 checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
+This dataset contains 78 records, including historical entries. Filter by `record_status` before comparing options. The 11 checklists above were reviewed against the linked sources on 2026-12-22. Other entries can include prior-cycle data, estimates and editorial assessments. A listed program or date does not guarantee that applications are open. Confirm eligibility, tuition and deadlines with the university.
 
 - **历史资料** · [交互设计硕士（历史资料，2027 秋不招生）](https://zhumelo.com/programs/cca-interaction-design) · [学校公告](https://www.cca.edu/)
 

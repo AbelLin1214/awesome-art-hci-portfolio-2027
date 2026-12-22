@@ -39,6 +39,21 @@
 
 [打开该项目的清单](https://zhumelo.com/checklist?programs=polimi-digital-interaction&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=polimi-digital-interaction)
 
+## Aalto · Collaborative and Industrial Design, Master of Arts (Art and Design)
+
+4–14 页只算作品集，需展示 4–6 件作品。英文简历、动机信和作品集按此顺序合成一个不超过 30 MB 的 PDF。2027 秋网申于芬兰时间 1 月 5 日截止，材料于 1 月 12 日截止。
+
+- [ ] 芬兰时间 2027 年 1 月 5 日 23:59 前提交网申，北京时间为 1 月 6 日 05:59。不要等到材料截止日才填表。
+- [ ] 动机信控制在 2,000 字符以内，含空格和特殊字符。回答设计成就、为何选校、想学什么、对职业发展的作用及毕业打算。
+- [ ] 给每件作品标明标题或主题、目的、年份、完成或展示发表信息和简短说明。团队作品注明本人贡献。把视频和网页的关键画面放入 PDF，外链和视频不参与评审。
+- [ ] 文件名按 coid-surname-firstname.pdf 填写。芬兰时间 1 月 12 日 23:59 前上传并保存全部附件，确认语言证明送达，北京时间为 1 月 13 日 05:59。
+
+- [CoID 专业材料、页数、评审和学费](https://www.aalto.fi/en/study-options/collaborative-and-industrial-design-master-of-arts-art-and-design)
+- [阿尔托 2027 秋网申及材料时间表](https://www.aalto.fi/en/admission-services/apply-to-masters-programmes)
+- [阿尔托英语成绩与送分要求](https://www.aalto.fi/en/admission-services/language-requirements-in-masters-admissions)
+
+[打开该项目的清单](https://zhumelo.com/checklist?programs=aalto-collaborative-industrial&utm_source=github&utm_medium=checklist&utm_campaign=portfolio_2027&utm_content=aalto-collaborative-industrial)
+
 ## CMU · Master of Human-Computer Interaction (MHCI)
 
 2027–28 届的作品样例为选交，可以是研究报告、代码仓库或设计案例。1 分钟本人出镜视频和 3 封推荐信为必交材料。申请截至 2027 年 1 月 15 日美东时间 15:00。
