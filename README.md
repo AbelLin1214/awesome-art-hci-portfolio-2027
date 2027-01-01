@@ -69,7 +69,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - **高频双校横向 PK 对比（17 组）**：https://zhumelo.com/compare
 - **零基础 / 理工 / 商科跨专业指南（8 条路径）**：https://zhumelo.com/cross-major
 
-## 近期参考日期（含预估）（2027/2028 · 更新于 2026-12-29）
+## 近期参考日期（含预估）（2027/2028 · 更新于 2027-01-01）
 | 截止日期 | 院校 | 项目 | 轮次 | 作品集规范详情 |
 | :--- | :--- | :--- | :--- | :--- |
 | `2027-01-05` | 帕森斯设计学院 (Parsons) | 设计与科技硕士 (MFA DT) | 2027 Fall Priority（含奖学金优先） | [查看规范](https://zhumelo.com/programs/parsons-mfa-dt) |
@@ -244,7 +244,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [平面设计 / 视觉传达 / 品牌设计 → 交互设计（UX / HCI / 产品设计）](https://zhumelo.com/cross-major/visual-graphic-to-ux-hci)
 - [非音乐科班（理工 / 传媒 / 自学 DAW 编曲） → 现代音乐制作 / 游戏音频 / 影视配乐](https://zhumelo.com/cross-major/non-music-major-to-music-production)
 
-## 深度攻略（29 篇）
+## 深度攻略（30 篇）
 - [2027 交互设计联申，港理工、米兰理工和 CMU 作品集怎么共用？](https://zhumelo.com/guides/polyu-polimi-cmu-hci-portfolio-2027)
 - [伦艺 LCC 作品集怎么交？2027 用户体验、游戏设计与动画硕士对照](https://zhumelo.com/guides/ual-lcc-portfolio-2027)
 - [RCA / UAL 面试被秒拒复盘：招生官一眼看穿的 5 种“机构味”与作品集自查清单](https://zhumelo.com/guides/rca-ual-interview-rejection-anti-template)
@@ -266,6 +266,7 @@ An open dataset and application guide for **53 global art, design, HCI/UX, game/
 - [皇艺 RCA 2027 首开联合本科学位值不值得申？真假 RCA 含金量、诺里奇授课模式与本科选校账](https://zhumelo.com/guides/rca-norwich-2027-joint-undergraduate-degree-truth)
 - [2026 新托福 1–6 分制与雅思单科重考（OSR）艺术名校红黑榜：RCA / UAL / UCL / CMU / Parsons 全核对](https://zhumelo.com/guides/new-toefl-1-6-scale-ielts-osr-art-schools-2027)
 - [美国艺术名校奖学金（Merit Scholarship）怎么拿、怎么 Argue？Parsons / Pratt / SVA / 伯克利实操清单](https://zhumelo.com/guides/us-art-school-scholarship-negotiation-guide)
+- [工作 2–5 年辞职读艺术/交互硕士值不值？在职备考时间表、年龄焦虑与真实回国/海外就业账](https://zhumelo.com/guides/working-professional-art-master-roi-guide)
 - [双非/计算机转交互设计 (HCI/UX) 留学选校与作品集全攻略（2027/2028）](https://zhumelo.com/guides/cs-to-hci-interaction-design-guide)
 - [技术美术 (TA) 与游戏设计研究生留学：院校对比与 Shader/管线作品集要求](https://zhumelo.com/guides/technical-art-game-design-master-guide)
 - [2027 英国皇艺 (RCA) 与伦艺 (UAL) 申请截止时间及作品集规范全解](https://zhumelo.com/guides/rca-ual-2027-portfolio-deadlines)
@@ -284,4 +285,4 @@ This dataset contains 78 records, including historical entries. Filter by `recor
 - **Live interactive database**: [https://zhumelo.com/schools](https://zhumelo.com/schools)
 - **Machine-readable CSV**: [data/programs-2027-2028.csv](./data/programs-2027-2028.csv)
 - **RSS Feed**: [https://zhumelo.com/rss.xml](https://zhumelo.com/rss.xml)
-- **Last updated**: `2026-12-29` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
+- **Last updated**: `2027-01-01` · Maintained by [Zhumelo (zhumelo.com)](https://zhumelo.com)
